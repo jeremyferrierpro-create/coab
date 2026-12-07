@@ -1,0 +1,21 @@
+# ---------------------------------------------------------------------------
+# COAB — site/version_3
+# ---------------------------------------------------------------------------
+
+# Données runtime des formulaires (données personnelles — JAMAIS dans git)
+data/
+*.log
+
+# Archives et maquettes lourdes (hors dépôt)
+docs/site/
+*.zip
+*.fig
+
+# Système / éditeurs
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.vscode/
+*.code-workspace
+node_modules/

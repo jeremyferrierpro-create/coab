@@ -1,0 +1,171 @@
+=== SHEET: Questionnaire accueillant ===
+COAB - Questionnaire accueillant.e (senior) pour le site internet |  |  |  |  |  |  | 
+Texte d'accueil à valider : « Vous avez une chambre libre et l'envie de partager votre quotidien en hébergeant un.e jeune ? Remplissez ce formulaire en quelques minutes : nous vous rappelons pour en parler et, si vous le souhaitez, nous venons vous rencontrer chez vous. Cela ne vous engage à rien. » |  |  |  |  |  |  | 
+Durée de saisie visée : 5 à 8 minutes. Colonne « Matching » = Oui : le même champ, avec les mêmes choix, doit exister dans le formulaire jeunes. |  |  |  |  |  |  | 
+Étape | N° | Question | Type de champ | Réponses proposées (séparées par ;) | Obligatoire | Matching | Remarque pour le site
+1 – Vous | 1.0 | Qui remplit ce formulaire ? | Choix unique | La personne qui accueillera ; Un proche (enfant, famille, ami) ; Un professionnel (aide à domicile, CCAS, assistante sociale…) | Oui | Non | Si proche ou professionnel : afficher la question 8
+1 – Vous | 2.0 | Prénom et nom | Texte |  | Oui | Non | 
+1 – Vous | 3.0 | Téléphone | Téléphone |  | Oui | Non | 
+1 – Vous | 4.0 | E-mail | E-mail |  | Non | Non | 
+1 – Vous | 5.0 | Préférez-vous être contacté par… | Choix unique | Téléphone ; E-mail ; Peu importe | Non | Non | 
+1 – Vous | 6.0 | Date de naissance | Date |  | Oui | Non | 
+1 – Vous | 7.0 | La personne qui accueillera vit… | Choix unique | Seule ; En couple ; Avec un autre membre de la famille ; En colocation  | Oui | Non | 
+1 – Vous | 8.0 | Nom, âge et coordonnées de la personne qui accueillera | Texte long |  | Non | Non | Affiché seulement si un proche ou un professionnel remplit
+2 – Le logement | 9.0 | Commune | Liste déroulante | Communes de l'Ariège ; Autre | Oui | Oui | Liste à rechercher en tapant
+2 – Le logement | 10.0 | Type de logement | Choix unique | Maison ; Appartement | Oui | Non | 
+2 – Le logement | 11.0 | Vous êtes… | Choix unique | Propriétaire ; Locataire du parc privé ; Locataire HLM | Non | Non | Si locataire : préciser que l'accord du bailleur peut être nécessaire
+2 – Le logement | 12.0 | La chambre proposée | Cases à cocher | Meublée ; Ferme à clé ; Chauffée ; Avec point d'eau ; Salle de bain privée ; WC privé  | Oui | Non | 
+2 – Le logement | 13.0 | Accès internet (wifi) | Choix unique | Oui ; Non ; Possible à installer | Non | Oui | 
+2 – Le logement | 14.0 | Transports à proximité | Cases à cocher | Bus ou car à moins de 10 min à pied ; Gare à moins de 15 min à pied ; Commerces à pied ; Rien à pied (voiture nécessaire) | Non | Oui | 
+2 – Le logement | 15.0 | Stationnement possible pour le jeune | Choix unique | Oui ; Non | Non | Oui | 
+2 – Le logement | 16.0 | Animaux à la maison | Choix unique | Aucun ; Chat ; Chien ; Autre | Non | Oui | 
+2 – Le logement | 17.0 | Le tabac chez vous | Choix unique | Non-fumeur, pas de tabac à la maison ; Je fume ; J'accepte un jeune fumeur (à l'extérieur) | Non | Oui | 
+2 – Le logement | 18.0 | Photo de la chambre | Fichier |  | Non | Non | Facultatif
+3 – Le projet | 19.0 | Pourquoi accueillir un jeune ? | Cases à cocher (3 max) | Ne plus être seul(e) ; Me sentir en sécurité, une présence la nuit ; Partager, échanger, transmettre ; Aider un jeune à se loger ; Un complément de revenu ; Un coup de main au quotidien | Oui | Oui | Lu par COAB, pas calculé
+3 – Le projet | 20.0 | Ce que vous attendez de la cohabitation | Choix unique | Une présence discrète, chacun sa vie ; Partager quelques moments (repas, discussions) ; Partager beaucoup de choses ensemble | Oui | Oui | 
+3 – Le projet | 21.0 | La formule envisagée | Choix unique | Solidaire : peu ou pas de loyer, avec une présence et des petits services ; Conviviale : un loyer modéré, plus d'indépendance ; Je ne sais pas encore | Non | Oui | Lien vers une page qui explique les formules
+3 – Le projet | 22.0 | Contrepartie financière souhaitée (€/mois) | Choix unique | 0 € ; Moins de 100 € ; 100 à 200 € ; 200 à 300 € ; À discuter | Non | Oui | 
+3 – Le projet | 23.0 | Petits services que vous aimeriez (jamais de soins) | Cases à cocher | Présence le soir ; Courses ; Aide avec le numérique ; Petit bricolage ou jardin ; Accompagnement en promenade ; Autre ; Aucun | Non | Oui | 
+3 – Le projet | 24.0 | Disponible à partir de | Date | Date  | Oui | Oui | 
+3 – Le projet | 25.0 | Durée souhaitée | Choix unique | Quelques mois ; Une année scolaire (sept. → juin) ; Un an ou plus ; Indifférent | Non | Oui | 
+4 – Le quotidien | 26.0 | Votre rythme | Choix unique | Lève-tôt, couche-tôt ; Plutôt couche-tard ; Variable | Non | Oui | 
+4 – Le quotidien | 27.0 | Les repas | Choix unique | Chacun pour soi ; Quelques repas ensemble par semaine ; Volontiers tous les soirs | Non | Oui | 
+4 – Le quotidien | 28.0 | Visites et invités du jeune | Choix unique | Pas d'invités ; En journée, en me prévenant ; À discuter | Non | Oui | 
+4 – Le quotidien | 29.0 | Retours tardifs et week-ends absents | Choix unique | Aucun problème ; Je préfère être prévenu(e) ; Je préfère un jeune présent le soir et les week-end | Non | Oui | 
+4 – Le quotidien | 30.0 | Vos centres d'intérêt | Cases à cocher | Cuisine ; Jardinage ; Lecture ; Musique ; Jeux de société ; Sport, marche ; Nature, animaux ; Numérique ; Culture, sorties ; Bricolage ; Autre | Non | Oui | 
+4 – Le quotidien | 31.0 | Le jeune idéal, en quelques mots | Texte court |  | Non | Non | 
+4 – Le quotidien | 32.0 | Une autre chose à nous dire ? (contraintes, souhaits) | Texte long |  | Non | Non | Ne pas poser de question de santé en case à cocher
+5 – Pour finir | 33.0 | Comment avez-vous connu COAB ? | Choix unique | Bouche-à-oreille ; Presse, radio ; Réseaux sociaux ; Événement, atelier ; Mairie, CCAS ; Professionnel (aide à domicile, médecin…) ; Autre | Non | Non | 
+5 – Pour finir | 34.0 | Vos disponibilités pour un appel | Cases à cocher | Matin ; Après-midi ; Fin de journée | Non | Non | 
+5 – Pour finir | 35.0 | J'accepte que COAB conserve ces informations pour étudier ma demande | Case à cocher | Texte RGPD : voir l'onglet « Notes pour le site » | Oui | Non | 
+
+=== SHEET: Questionnaire jeune ===
+Questionnaire jeune (aligné sur le formulaire accueillant) |  |  |  |  |  |  |  | 
+Proposition alignée sur les champs de matching. Le formulaire jeunes existant de Cohabilis (cohabilis.org/formulaire-jeunes) se charge depuis Zoho et n'a pas pu être lu : comparer avec lui et remplir la colonne jaune. |  |  |  |  |  |  |  | 
+Étape | N° | Question | Type de champ | Réponses proposées (séparées par ;) | Obligatoire | Matching / orientation | Remarque pour le site | Dans le formulaire Cohabilis ?
+1 – Vous | 1.0 | Prénom et nom | Texte |  | Oui | Non |  | 
+1 – Vous | 2.0 | Téléphone | Téléphone |  | Oui | Non |  | 
+1 – Vous | 3.0 | E-mail | E-mail |  | Oui | Non |  | 
+1 – Vous | 4.0 | Date de naissance | Date |  | Oui | Orientation | Moins de 30 ans : cohabitation (CIS) ; 15-30 ans : HTH ; 30 ans et plus : autre solution | 
+1 – Vous | 5.0 | Votre situation | Choix unique | Étudiant ; Apprenti ; Stagiaire ; Jeune actif (CDD, CDI, intérim) ; En formation ou service civique ; Demandeur d'emploi ; Autre | Oui | Orientation |  | 
+1 – Vous | 6.0 | Établissement, employeur ou formation | Texte |  | Non | Non |  | 
+1 – Vous | 7.0 | Êtes-vous accompagné par une structure (mission locale, assistante sociale, association) ? | Choix unique + texte | Non ; Oui (préciser laquelle) | Non | Orientation | Si oui : proposer le questionnaire prescripteur à la structure | 
+2 – Votre recherche | 8.0 | Où cherchez-vous ? | Cases à cocher + texte | Foix et alentours ; Pamiers ; Saint-Girons ; Lavelanet ; Mirepoix ; Tarascon ; Autre commune | Oui | Oui | Même liste de communes que le formulaire accueillant | 
+2 – Votre recherche | 9.0 | Lieu d'études ou de travail | Texte (commune) |  | Oui | Oui | Sert à calculer la distance | 
+2 – Votre recherche | 10.0 | Logement souhaité à partir du | Date |  | Oui | Oui |  | 
+2 – Votre recherche | 11.0 | Durée souhaitée | Choix unique | Quelques nuits ou semaines ; Quelques mois ; Une année scolaire (sept. → juin) ; Un an ou plus | Oui | Oui | Moins de 8 mois et besoin ponctuel : HTH possible | 
+2 – Votre recherche | 12.0 | Présent surtout… | Choix unique | Toute la semaine ; En semaine seulement ; Par périodes (alternance, stages) | Non | Oui |  | 
+2 – Votre recherche | 13.0 | Budget maximum par mois, charges comprises | Choix unique | 0 € ; Moins de 100 € ; 100 à 200 € ; 200 à 300 € ; Plus de 300 € | Oui | Oui | Mêmes tranches que la contrepartie côté accueillant | 
+2 – Votre recherche | 14.0 | La formule qui vous intéresse | Choix unique | Solidaire : peu ou pas de loyer, avec une présence et des petits services ; Conviviale : un loyer modéré, plus d'indépendance ; Je ne sais pas encore | Non | Oui |  | 
+2 – Votre recherche | 15.0 | Mobilité | Cases à cocher | Permis de conduire ; Voiture ; Vélo ou deux-roues ; Transports en commun uniquement | Oui | Oui |  | 
+2 – Votre recherche | 16.0 | Besoin d'internet pour vos études ou votre travail | Choix unique | Oui, indispensable ; Utile ; Non | Non | Oui |  | 
+3 – Votre projet | 17.0 | Pourquoi vivre chez une personne âgée ? | Cases à cocher (3 max) | Un logement à petit prix ; Ne pas être seul(e) ; Partager, échanger avec une autre génération ; Me rendre utile ; Être près de mon lieu d'études ou de travail ; Je n'ai pas d'autre solution | Oui | Oui | Lu par COAB, pas calculé | 
+3 – Votre projet | 18.0 | Ce que vous cherchez dans la cohabitation | Choix unique | Une présence discrète, chacun sa vie ; Partager quelques moments (repas, discussions) ; Partager beaucoup de choses ensemble | Oui | Oui | Mêmes choix que côté accueillant | 
+3 – Votre projet | 19.0 | Petits services que vous pouvez rendre (jamais de soins) | Cases à cocher | Présence le soir ; Courses ; Aide avec le numérique ; Petit bricolage ou jardin ; Accompagnement en promenade ; Aucun | Non | Oui | Mêmes choix que côté accueillant | 
+4 – Votre quotidien | 20.0 | Fumez-vous ? | Choix unique | Non ; Oui, à l'extérieur seulement ; Oui | Oui | Oui | Bloquant avec « Non-fumeur » côté accueillant | 
+4 – Votre quotidien | 21.0 | Les animaux | Choix unique | Aucun problème ; Allergie ou peur des chiens ; Allergie ou peur des chats ; J'ai un animal | Oui | Oui |  | 
+4 – Votre quotidien | 22.0 | Votre rythme | Choix unique | Lève-tôt, couche-tôt ; Plutôt couche-tard ; Variable | Non | Oui |  | 
+4 – Votre quotidien | 23.0 | Les repas | Choix unique | Chacun pour soi ; Quelques repas ensemble par semaine ; Volontiers tous les soirs | Non | Oui |  | 
+4 – Votre quotidien | 24.0 | Vous recevez des amis… | Choix unique | Jamais à la maison ; De temps en temps, en journée ; Souvent | Non | Oui |  | 
+4 – Votre quotidien | 25.0 | Retours tardifs et week-ends | Choix unique | Je rentre rarement tard ; Je rentre parfois tard ; Je pars souvent le week-end | Non | Oui |  | 
+4 – Votre quotidien | 26.0 | Vos centres d'intérêt | Cases à cocher | Cuisine ; Jardinage ; Lecture ; Musique ; Jeux de société ; Sport, marche ; Nature, animaux ; Numérique ; Culture, sorties ; Bricolage ; Autre | Non | Oui | Mêmes choix que côté accueillant | 
+4 – Votre quotidien | 27.0 | Présentez-vous en quelques mots | Texte long |  | Oui | Non |  | 
+5 – Pour finir | 28.0 | Comment avez-vous connu COAB ? | Choix unique | Bouche-à-oreille ; Établissement scolaire ou employeur ; Mission locale ; Réseaux sociaux ; Événement ; Autre | Non | Non |  | 
+5 – Pour finir | 29.0 | J'accepte que COAB conserve ces informations pour étudier ma demande | Case à cocher | Texte RGPD : voir l'onglet « Notes pour le site » | Oui | Non |  | 
+
+=== SHEET: Questionnaire prescripteur ===
+Questionnaire prescripteur (structures qui orientent) |  |  |  |  |  |  | 
+Pour les structures qui orientent une personne vers COAB (assistantes sociales, CCAS, missions locales, associations). Les réponses marquées « Orientation » servent à choisir le dispositif (onglet « Dispositifs et critères »), la liste des pièces et le délai. |  |  |  |  |  |  | 
+Étape | N° | Question | Type de champ | Réponses proposées (séparées par ;) | Obligatoire | Matching / orientation | Remarque pour le site
+1 – Votre structure | 1.0 | Nom de la structure | Texte |  | Oui | Non | 
+1 – Votre structure | 2.0 | Type de structure | Choix unique | CCAS, CIAS ; Département (service social, PMI, autonomie) ; Mission locale ; Association ; Établissement de santé ; Service d'aide à domicile ; Bailleur social ; Établissement scolaire ou universitaire ; Autre | Oui | Non | 
+1 – Votre structure | 3.0 | Nom, fonction, téléphone et e-mail du référent | Texte |  | Oui | Non | Le référent reste l'interlocuteur de COAB pendant toute la démarche
+2 – La personne orientée | 4.0 | La personne cherche… | Choix unique | À accueillir quelqu'un chez elle ; À être hébergée | Oui | Orientation | Affiche ensuite les questions « accueillant » ou « accueilli »
+2 – La personne orientée | 5.0 | Prénom (ou initiales), âge | Texte + nombre |  | Oui | Orientation | L'âge décide du dispositif possible
+2 – La personne orientée | 6.0 | Commune de résidence ou commune recherchée | Liste des communes |  | Oui | Oui | 
+2 – La personne orientée | 7.0 | La personne est informée et d'accord pour être contactée par Coab | Case à cocher |  | Oui | Non | Obligatoire avant tout contact
+3 – Si la personne veut accueillir | 8.0 | Elle est… | Choix unique | Propriétaire ; Locataire du parc privé ; Locataire HLM | Oui | Orientation | Locataire : CIS = information du bailleur ; HTH = accord du propriétaire
+3 – Si la personne veut accueillir | 9.0 | Chambre disponible | Choix unique | Oui, meublée ; Oui, à meubler ; Non | Oui | Orientation | 
+3 – Si la personne veut accueillir | 10.0 | Autonomie au quotidien | Choix unique | Autonome ; Aide ponctuelle (ménage, courses) ; Aide importante (soins, toilette) | Oui | Orientation | Aide importante : la cohabitation ne remplace pas une aide professionnelle
+3 – Si la personne veut accueillir | 11.0 | Type de personne qu'elle accepterait d'accueillir | Cases à cocher | Étudiant ou apprenti ; Jeune actif ; Jeune en insertion ; Personne réfugiée ; Indifférent | Non | Orientation | 
+3 – Si la personne veut accueillir | 12.0 | Durée envisagée | Choix unique | Quelques semaines ; Quelques mois ; Un an ou plus | Non | Orientation | 
+4 – Si la personne cherche un hébergement | 13.0 | Situation | Choix unique | Étudiant ; Apprenti, stagiaire, alternant ; Jeune actif ; En insertion (garantie jeunes, formation) ; Sans emploi ; Autre | Oui | Orientation | 
+4 – Si la personne cherche un hébergement | 14.0 | Situation administrative utile à l'orientation | Choix unique | Française ou européenne ; Titre de séjour en cours ; Réfugiée ou protection subsidiaire ; Demandeuse d'asile ; Autre ou ne sait pas | Oui | Orientation | Ne demander que ce qui sert à choisir le dispositif ; pas de copie de document à ce stade
+4 – Si la personne cherche un hébergement | 15.0 | Ressources mensuelles approximatives | Choix unique | Aucune ; Moins de 500 € ; 500 à 1 000 € ; Plus de 1 000 € | Oui | Orientation | Sert à vérifier qu'une contrepartie est possible
+4 – Si la personne cherche un hébergement | 16.0 | Besoin | Choix unique | Ponctuel (stage, formation, emploi court) ; Durable (plusieurs mois) ; Urgent (sans solution sous 15 jours) | Oui | Orientation | Urgent : orienter aussi vers le 115 / SIAO
+4 – Si la personne cherche un hébergement | 17.0 | Date d'entrée souhaitée et durée | Date + choix | Quelques nuits ou semaines ; Moins de 8 mois ; Une année scolaire ; Un an ou plus | Oui | Orientation | 
+4 – Si la personne cherche un hébergement | 18.0 | Fumeur, animal, contraintes particulières | Texte court |  | Non | Oui | 
+5 – L'accompagnement | 19.0 | Un accompagnement social est-il en place ? | Choix unique | Oui, régulier ; Oui, ponctuel ; Non | Oui | Orientation | Hébergement citoyen : un accompagnement social est en général requis
+5 – L'accompagnement | 20.0 | Points de vigilance à connaître (santé, comportement, situation familiale) | Texte long |  | Non | Non | Uniquement ce qui est utile à la cohabitation, avec l'accord de la personne
+5 – L'accompagnement | 21.0 | Pièces déjà disponibles | Cases à cocher | Pièce d'identité ; Justificatif de situation (scolarité, contrat, stage) ; Justificatif de ressources ; Attestation d'assurance ; Titre de séjour ou récépissé | Non | Orientation | Permet d'estimer le délai
+6 – Pour finir | 22.0 | J'atteste que la personne a donné son accord et j'accepte que COAB conserve ces informations | Case à cocher | Texte RGPD adapté aux prescripteurs | Oui | Non | 
+
+=== SHEET: Champs communs (matching inform ===
+Les champs communs senior / jeune pour le matching --> score de compatibilité  |  |  |  | 
+Chaque ligne doit avoir exactement les mêmes choix de réponse dans les deux formulaires. Un critère bloquant écarte le binôme (à valider) ; les autres donnent un score.  |  |  |  | 
+Critère | Côté senior | Côté jeune (à aligner) | Rôle dans le matching | Déjà dans le formulaire jeunes ?
+Lieu | Commune du logement | Communes souhaitées, lieu d'études ou de travail | Bloquant (distance) | 
+Dates | Disponible à partir de | Logement souhaité à partir de | Bloquant | 
+Durée | Durée souhaitée | Durée souhaitée | Score | 
+Formule | Formule envisagée | Formule recherchée | Score fort | 
+Argent | Contrepartie souhaitée | Budget maximum | Bloquant si le budget est trop bas | 
+Tabac | Tabac à la maison, fumeur accepté | Fumeur ou non | Bloquant | 
+Animaux | Animaux à la maison | Allergie ou peur des animaux, a un animal | Bloquant | 
+Mobilité | Transports à proximité, stationnement | A le permis, une voiture, utilise les transports | Bloquant si rien à pied et pas de voiture | 
+Internet | Wifi | Besoin d'internet pour études ou travail | Score | 
+Attentes | Ce que vous attendez de la cohabitation | Ce que vous cherchez (présence discrète, moments partagés, beaucoup de partage) | Score fort | 
+Services | Petits services souhaités | Petits services que je peux rendre | Score | 
+Rythme | Votre rythme | Votre rythme | Score | 
+Repas | Les repas | Les repas | Score | 
+Invités | Visites et invités | Je reçois des amis | Score | 
+Absences | Retours tardifs, week-ends | Je rentre tard, je pars le week-end | Score | 
+Goûts | Centres d'intérêt | Centres d'intérêt | Score (sujets de conversation) | 
+Motivation | Pourquoi accueillir | Pourquoi vivre chez un senior | Lu par COAB, pas calculé | 
+Après le matching informatif, c'est toujours Coab qui choisit qui présenter à qui, après la visite chez le senior et l'entretien préalable avec le jeune. |  |  |  | 
+
+=== SHEET: Dispositifs et critères (à conf ===
+Les dispositifs d'hébergement chez l'habitant : critères, pièces et délais |  |  |  |  | 
+Délais indicatifs = estimations Coab, à ajuster avec l'expérience. Vérifier le cadre juridique avec l'ADIL de l'Ariège avant de lancer un nouveau dispositif. |  |  |  |  | 
+ | Cohabitation intergénérationnelle solidaire (CIS) | Hébergement temporaire chez l'habitant (HTH) | Logement contre services | Hébergement citoyen et solidaire | 
+Qui est accueilli | Un jeune de moins de 30 ans (étudiant, apprenti, jeune actif…). | Un jeune de 15 à 30 ans, pour un stage, une formation, une alternance, un emploi court ou en attente d'un logement durable. | Toute personne majeure, sans condition d'âge. | Personne réfugiée ou bénéficiaire de la protection internationale (programmes de l'État) ; certains programmes associatifs accueillent aussi des demandeurs d'asile. | 
+Qui accueille | Une personne de 60 ans et plus, propriétaire ou locataire (parc privé ou HLM). Un locataire informe son bailleur avant ; celui-ci ne peut pas s'y opposer. | Tout âge. Propriétaire ou locataire du parc privé, avec l'accord préalable du propriétaire. | Tout particulier disposant d'une chambre ou d'un logement. | Tout particulier disposant d'une chambre privative dans sa résidence principale. | 
+Durée | Librement fixée, pas de durée minimum ou maximum, renouvelable. Préavis d'un mois. | Courte ou ponctuelle : au maximum 8 mois ou 240 jours par an pour une même personne. | Libre, à fixer par écrit. | En général 3 à 12 mois (programmes de l'État) ; 4 à 6 semaines par famille pour JRS Welcome. | 
+Argent | Contrepartie financière modeste, librement fixée dans le parc privé, plus une part des charges. Menus services possibles, sans but lucratif. | Contribution financière fixée par la structure ; frais de gestion ou adhésion possibles. | Pas de loyer ou un loyer réduit, compensé par des services. | Gratuit pour la personne accueillie. | 
+Cadre juridique | Loi ELAN 2018 : art. L118-1 du CASF et L631-17 du CCH. Contrat de CIS + charte. La loi de 1989 sur les baux ne s'applique pas. | Contrat d'hébergement chez l'habitant, encadré par une structure (en général un réseau Habitat Jeunes). La loi de 1989 ne s'applique pas. | Pas de cadre spécifique : convention d'occupation ou prêt à usage. Risque de requalification en contrat de travail ou en bail si les services ressemblent à un emploi. | Programmes de l'État pilotés par la DIHAL, mis en œuvre par des associations conventionnées ; convention d'hébergement. | 
+Accompagnement | Structure accompagnatrice qui respecte la charte (Coab, réseau Cohabilis). | Structure qui met en relation et fait la médiation (réseau Habitat Jeunes). | Aucun obligatoire, d'où le risque. À encadrer par une association. | Association opératrice : suivi de la cohabitation et accompagnement social de la personne accueillie ? A confirmer ! | 
+Pièces nécessaires | Pièces d'identité ; justificatif de situation du jeune ; assurance habitation du senior et responsabilité civile du jeune ; information écrite du bailleur si le senior est locataire ; contrat, charte, état des lieux ; adhésions. | Pièces d'identité ; justificatif de stage, contrat ou formation ; accord écrit du propriétaire si l'hébergeur est locataire ; contrat d'hébergement ; assurance. | Pièces d'identité ; convention écrite détaillant services, horaires, durée ; assurances. | Titre de séjour ou récépissé ; évaluation du travailleur social ; convention avec l'association ; assurance de l'accueillant. | 
+Délai indicatif de mise en place | 3 à 8 semaines : visite chez le senior, entretien avec le jeune, rencontre, signature. | 1 à 3 semaines si un hébergeur est disponible. | À déconseiller tel quel : orienter vers la CIS si les âges le permettent. | 1 à 2 mois, selon l'association et les places. | 
+Qui le porte en Ariège | Coab (réseau Cohabilis). | Pas d'opérateur identifié en Ariège à ce jour : à vérifier auprès de l'URHAJ Occitanie. Coab pourrait le porter en partenariat. | Personne : Coab peut le transformer en CIS ou en HTH. Ca peut être intéressant dans le cas de la mise à disposition d'un logement indépendant (cas qu'on a eu récemment), le logement est actuellement vacant  | Pas d'antenne en Ariège identifiée : J'accueille, Singa et JRS Welcome sont à Toulouse. | 
+COAB oriente vers ce dispositif si… | Accueillant de 60 ans et plus ET jeune de moins de 30 ans ET projet de vie partagée de plusieurs mois. | Jeune de 15 à 30 ans ET besoin ponctuel (moins de 8 mois) ou accueillant de moins de 60 ans. | Hors des âges CIS et HTH pour l'accueilli.e ou pour logement indépendant : étudier au cas par cas, avec un cadre écrit. | Personne réfugiée, protégée ou demandeuse d'asile, sans solution : passer le relais à l'opérateur. | 
+Sources
+ADIL 44, « Hébergement temporaire chez l'habitant ou cohabitation intergénérationnelle solidaire, quel dispositif choisir ? » (18/09/2026) – anil.org                                
+ANIL, « Comment puis-je mettre en place la cohabitation intergénérationnelle solidaire dans mon logement ? » – anil.org                                
+Cohabilis, fiche « La cohabitation intergénérationnelle » – cohabilis.org                                
+DIHAL, programme « Hébergement citoyen » : bilans et cahiers des charges – info.gouv.fr                                
+JRS Welcome Toulouse et J'accueille Toulouse – jeveuxaider.gouv.fr                                 |  |  |  |  | 
+
+=== SHEET: Fédérations et contacts (Théo) ===
+Fédérations, grandes associations et points de contact |  |  |  |  |  | 
+Coordonnées relevées en ligne le 04/12/2026 : à vérifier au premier contact. Colonne jaune : suivi des échanges. |  |  |  |  |  | 
+Dispositif | Structure | Rôle | Zone | Contact | Site | Suivi COAB
+CIS | Cohabilis – réseau national de la cohabitation intergénérationnelle solidaire | Tête de réseau de COAB : outils, charte, formation, formulaire jeunes | France | Via l'espace membres | cohabilis.org | membre
+CIS | Ensemble2Générations, Le Pari Solidaire et autres réseaux CIS | Associations de cohabitation intergénérationnelle (pour échanger des pratiques) | France | Via leurs sites | — | 
+HTH | URHAJ Occitanie – Union régionale pour l'habitat des jeunes | Coordonne l'hébergement temporaire chez l'habitant en Occitanie ; savoir s'il existe un opérateur en Ariège | Occitanie | Via le site de l'UNHAJ (habitatjeunes.org) | habitatjeunes.org | déjà en lien 
+Hébergement citoyen | J'accueille – antenne de Toulouse (créé par Singa) | Accueil de personnes réfugiées chez des particuliers | Toulouse | toulouse@jaccueille.fr | jaccueille.fr | planifier un appel
+Hébergement citoyen | Singa Toulouse | Mouvement d'accueil et d'insertion des personnes réfugiées | Toulouse | contacttoulouse@singa.fr | singa.fr | planifier un appel
+Hébergement citoyen | JRS Welcome Toulouse | Hébergement gratuit et temporaire de personnes en demande d'asile ou réfugiées, dans un réseau de familles | Toulouse | 06 07 12 04 58 | jrsfrance.org | planifier un appel
+Hébergement citoyen | DIHAL – Délégation interministérielle à l'hébergement et à l'accès au logement | Pilote nationale des programmes d'hébergement citoyen | France | contact.dihal@dihal.gouv.fr | info.gouv.fr | planifier un appel
+Tous | Secours Catholique – délégation Ariège-Garonne | Accueil, hébergement d'urgence, orientation ; prescripteur | Ariège, Haute-Garonne | 05 34 25 67 40 | ariegegaronne.secours-catholique.org | planifier un appel
+Tous | ADIL de l'Ariège | Conseil juridique gratuit sur le logement : vérifier les contrats | Ariège | Via anil.org (rubrique ADIL 09) | anil.org | planifier un appel
+Urgence | SIAO de l'Ariège – 115 | Hébergement d'urgence : à activer en parallèle si la personne est sans solution | Ariège | 115 | — | planifier un appel
+
+=== SHEET: Notes pour le site (Jeremy) ===
+Notes pour Jérémy (mise en ligne) | 
+Sujet | Ce qu'il faut faire
+Présentation | Un formulaire en x étapes avec une barre de progression ? Lisible pour une personne âgée : gros caractères, gros boutons, une question par ligne.
+Champs obligatoires | Seulement ceux marqués « Oui » dans la colonne Obligatoire. Le reste peut être complété au téléphone.
+Cas du proche | Si « Un proche » ou « Un professionnel » est choisi à la question 1, afficher la question 8 sur la personne qui accueillera.
+Après l'envoi | Message de confirmation : « Merci ! Nous vous rappelons sous quelques jours. » Notification par e-mail à coab.ariege@gmail.com. Réponse ajoutée dans un tableau exportable en Excel ou CSV, pour l'outil de suivi de COAB.
+Consentement RGPD | « J'accepte que COAB conserve ces informations pour étudier ma demande et me recontacter. Elles ne sont partagées avec personne en dehors de l'association. Je peux demander leur modification ou leur suppression à tout moment en écrivant à coab.ariege@gmail.com. » Prévoir une durée de conservation, par exemple deux ans sans contact.
+Données sensibles | Ne pas demander d'informations de santé en cases à cocher. Le texte libre « Une autre chose à nous dire ? » suffit ; on en parle lors de la visite ou de l'appel (idem sur les situations administratives).
+

@@ -1,0 +1,76 @@
+:root {
+  /* Palette exacte extraite de site-coab-maquette.fig */
+  --color-bg-page: #ffffff;
+  --color-bg-header: rgba(255, 255, 255, 0.92);
+  --color-surface-lavender: #ece8f8;
+  --color-surface-lavender-alt: #ede8fb;
+
+  --color-accent-coral: #f85c48;
+  --color-accent-red: #ef4b39;
+  --color-primary-violet: #5f40b9;
+  --color-primary-violet-deep: #5b3fb5;
+  --color-teal: #0d9092;
+  --color-teal-dark: #08787b;
+
+  --color-ink-dark: #38373d;
+  --color-ink-charcoal: #2b2a2f;
+  --color-ink-faq: #1c1b1f;
+  --color-border-card: #bdbbbb;
+  --color-divider-gray: #d9d9d9;
+  --color-black: #000000;
+  --color-white: #ffffff;
+  --color-white-92: rgba(255, 255, 255, 0.92);
+
+  /* Polices */
+  --font-display: "Anton", Impact, sans-serif;
+  --font-condensed: "Barlow Condensed", Arial Narrow, sans-serif;
+  --font-body: "Maven Pro", system-ui, -apple-system, sans-serif;
+  --font-sans: "Nunito Sans", system-ui, -apple-system, sans-serif;
+  --font-pill: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-serif: "Crimson Text", Georgia, serif;
+
+  /* Échelle fluide desktop (ramène la maquette Figma 1523px à une taille web naturelle sans effet de zoom) */
+  --base-rem: clamp(10.5px, calc(100vw / 118), 13.5px);
+  /* Facteur d'échelle accessibilité (A- / A / A+) */
+  --font-scale: 1;
+
+  /* Rayons & épaisseurs */
+  --radius-pill: 99px;
+  --radius-toolbar-pill: 50px;
+  --radius-partner-card: 1.875rem;
+  --border-btn: 4px;
+
+  /* Largeurs de référence (en rem sur base 16px = 1523px / 1512px) */
+  --canvas-width: 95.1875rem;
+  --header-inner-width: 94.5rem;
+}
+
+@media (max-width: 1200px) {
+  :root {
+    --base-rem: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --base-rem: 16px;
+  }
+}
+
+/* Mode Contraste élevé (activé via la barre d'accessibilité) */
+html[data-contrast="high"] {
+  --color-bg-page: #ffffff;
+  --color-bg-header: #ffffff;
+  --color-surface-lavender: #f4f1ff;
+  --color-surface-lavender-alt: #f4f1ff;
+  --color-accent-coral: #b31e0e;
+  --color-accent-red: #b31e0e;
+  --color-primary-violet: #2d1478;
+  --color-primary-violet-deep: #2d1478;
+  --color-teal: #045456;
+  --color-teal-dark: #034142;
+  --color-ink-dark: #000000;
+  --color-ink-charcoal: #000000;
+  --color-ink-faq: #000000;
+  --color-border-card: #000000;
+}

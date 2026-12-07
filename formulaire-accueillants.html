@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Je propose un logement — COAB Cohabitation intergénérationnelle solidaire</title>
+  <meta name="description" content="Formulaire pour les personnes qui souhaitent accueillir un jeune en cohabitation intergénérationnelle solidaire avec COAB en Ariège.">
+  <meta name="robots" content="index, follow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@400;600;700&family=Crimson+Pro:wght@700&family=Crimson+Text:wght@400;700&family=Maven+Pro:wght@400;500;700&family=Nunito+Sans:wght@400;700;800&family=Plus+Jakarta+Sans:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/form-jeunes.css">
+  <link rel="stylesheet" href="css/v2-v3-extras.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au formulaire d'accueil</a>
+
+  <div class="site-chrome">
+    <div class="a11y-toolbar" role="region" aria-label="Outils d'accessibilité">
+      <div class="a11y-toolbar__inner">
+        <div class="a11y-toolbar__group" role="group" aria-label="Taille du texte">
+          <button type="button" class="a11y-btn a11y-btn--sm" data-font-action="decrease" aria-label="Diminuer la taille du texte">A-</button>
+          <button type="button" class="a11y-btn a11y-btn--md" data-font-action="reset" aria-label="Réinitialiser la taille du texte" aria-pressed="true">A</button>
+          <button type="button" class="a11y-btn a11y-btn--sm" data-font-action="increase" aria-label="Augmenter la taille du texte">A+</button>
+        </div>
+        <span class="a11y-toolbar__divider" aria-hidden="true"></span>
+        <button type="button" class="a11y-btn a11y-btn--contrast" data-contrast-toggle aria-pressed="false">Contraste élevé</button>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-header__logo" aria-label="COAB, cohabitation intergénérationnelle solidaire - Retour à l'accueil">
+          <img src="assets/img/logo-coab.png" alt="COAB — Cohabitation intergénérationnelle solidaire" width="144" height="65">
+        </a>
+
+        <a href="tel:+33650774627" class="phone-pill">06 50 77 46 27</a>
+
+        <nav id="primary-navigation" class="main-nav" aria-label="Navigation principale">
+          <ul class="main-nav__list">
+            <li><a href="formulaire-accueillants.html" class="main-nav__link" aria-current="page">J’ai une chambre libre</a></li>
+            <li><a href="formulaire-jeunes.html" class="main-nav__link">Je cherche un logement</a></li>
+            <li><a href="formulaire-prescripteurs.html" class="main-nav__link">Je suis prescripteur</a></li>
+          </ul>
+        </nav>
+
+        <a href="index.html#faq" class="faq-nav-link">Questions fréquentes</a>
+      </div>
+    </header>
+  </div>
+
+  <main id="main-content" class="page-main page-form-jeunes">
+    <div class="v3-header-compact">
+      <a href="index.html" class="form-hero__back"><span aria-hidden="true">←</span> Retour à l’accueil COAB</a>
+      <h1 id="page-title" class="v2-page-title">Proposer un logement — Formulaire en 5 étapes</h1>
+      <p class="v2-help-summary">Vous avez une chambre libre et l’envie de partager votre quotidien en hébergeant un.e jeune ? Remplissez ce formulaire en quelques minutes : nous vous rappelons pour en parler et, si vous le souhaitez, nous venons vous rencontrer chez vous. Cela ne vous engage à rien.</p>
+    </div>
+
+    <section aria-label="Formulaire d'accueil d'un jeune">
+      <div class="lavender-panel lavender-panel--form">
+        <h2 class="display-title display-title--form-banner">Ma demande</h2>
+
+        <nav class="form-stepper" aria-label="Étapes du formulaire">
+          <button type="button" class="form-stepper__step" data-step-target="etape-1" aria-current="step">
+            <span class="form-stepper__num">1</span>
+            <span class="form-stepper__label">Vous</span>
+          </button>
+          <button type="button" class="form-stepper__step" data-step-target="etape-2">
+            <span class="form-stepper__num">2</span>
+            <span class="form-stepper__label">Le logement</span>
+          </button>
+          <button type="button" class="form-stepper__step" data-step-target="etape-3">
+            <span class="form-stepper__num">3</span>
+            <span class="form-stepper__label">Le projet</span>
+          </button>
+          <button type="button" class="form-stepper__step" data-step-target="etape-4">
+            <span class="form-stepper__num">4</span>
+            <span class="form-stepper__label">Le quotidien</span>
+          </button>
+          <button type="button" class="form-stepper__step" data-step-target="etape-5">
+            <span class="form-stepper__num">5</span>
+            <span class="form-stepper__label">Pour finir</span>
+          </button>
+        </nav>
+
+        <form id="form-accueillants" data-coab-form data-type="accueillant" data-endpoint="api/soumettre.php" novalidate>
+          <!-- Honeypot anti-spam (invisible pour les humains) -->
+          <div class="hp-field" aria-hidden="true">
+            <label for="website">Ne pas remplir ce champ</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <!-- ============================================================
+               ÉTAPE 1 — VOUS
+               ============================================================ -->
+          <fieldset id="etape-1" class="form-section-card" style="border-top:none;border-right:none;border-bottom:none;">
+            <div class="form-section-card__header">
+              <span class="form-section-card__num" aria-hidden="true">1</span>
+              <legend class="form-section-card__title">Vous</legend>
+            </div>
+
+            <!-- Q1 : Qui remplit ce formulaire ? -->
+            <div class="field-group" data-required-group="qui_remplit">
+              <span class="field-label">Qui remplit ce formulaire ?<span class="field-required">*</span></span>
+              <div class="choice-grid choice-grid--1">
+                <label class="choice-card">
+                  <input type="radio" name="qui_remplit" value="La personne qui accueillera">
+                  <span class="choice-card__text">La personne qui accueillera</span>
+                </label>
+                <label class="choice-card">
+                  <input type="radio" name="qui_remplit" value="Un proche (enfant, famille, ami)">
+                  <span class="choice-card__text">Un proche (enfant, famille, ami)</span>
+                </label>
+                <label class="choice-card">
+                  <input type="radio" name="qui_remplit" value="Un professionnel (aide à domicile, CCAS, assistante sociale…)">
+                  <span class="choice-card__text">Un professionnel (aide à domicile, CCAS, assistante sociale…)</span>
+                </label>
+              </div>
+              <p class="field-error" id="error-qui_remplit" aria-live="polite"></p>
+            </div>
+
+            <div class="field-grid">
+              <!-- Q2 : Prénom et nom -->
+              <div class="field-group">
+                <label for="nom_complet" class="field-label">Prénom et nom<span class="field-required">*</span></label>
+                <input type="text" id="nom_complet" name="nom_complet" class="field-control" autocomplete="name" required>
+                <p class="field-error" id="error-nom_complet" aria-live="polite"></p>
+              </div>
+
+              <!-- Q3 : Téléphone -->
+              <div class="field-group">
+                <label for="telephone" class="field-label">Téléphone<span class="field-required">*</span></label>
+                <div class="phone-input-wrap">
+                  <span class="phone-prefix" aria-hidden="true">+33</span>
+                  <input type="tel" id="telephone" name="telephone" class="field-control" autocomplete="tel-national" placeholder="6 12 34 56 78" required>
+                </div>
+                <p class="field-error" id="error-telephone" aria-live="polite"></p>
+              </div>
+
+              <!-- Q4 : E-mail -->
+              <div class="field-group">
+                <label for="email" class="field-label">E-mail</label>
+                <input type="email" id="email" name="email" class="field-control" autocomplete="email" placeholder="exemple@domaine.fr">
+                <p class="field-error" id="error-email" aria-live="polite"></p>
+              </div>
+
+              <!-- Q6 : Date de naissance -->
+              <div class="field-group">
+                <label for="date_naissance" class="field-label">Date de naissance<span class="field-required">*</span></label>
+                <input type="date" id="date_naissance" name="date_naissance" class="field-control" autocomplete="bday" required>
+                <p class="field-error" id="error-date_naissance" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="field-grid">
+              <!-- Q5 : Préférence de contact -->
+              <div class="field-group" data-required-group="contact_prefere">
+                <span class="field-label">Préférez-vous être contacté par…</span>
+                <div class="choice-grid choice-grid--1">
+                  <label class="choice-card">
+                    <input type="radio" name="contact_prefere" value="Téléphone">
+                    <span class="choice-card__text">Téléphone</span>
+                  </label>
+                  <label class="choice-card">
+                    <input type="radio" name="contact_prefere" value="E-mail">
+                    <span class="choice-card__text">E-mail</span>
+                  </label>
+                  <label class="choice-card">
+                    <input type="radio" name="contact_prefere" value="Peu importe">
+                    <span class="choice-card__text">Peu importe</span>
+                  </label>
+                </div>
+                <p class="field-error" id="error-contact_prefere" aria-live="polite"></p>
+              </div>
+
+              <!-- Q7 : Situation de logement -->
+              <div class="field-group" data-required-group="vit_avec">
+                <span class="field-label">La personne qui accueillera vit…<span class="field-required">*</span></span>
+                <div class="choice-grid choice-grid--1">
+                  <label class="choice-card">
+                    <input type="radio" name="vit_avec" value="Seule">
+                    <span class="choice-card__text">Seule</span>
+                  </label>
+                  <label class="choice-card">
+                    <input type="radio" name="vit_avec" value="En couple">
+                    <span class="choice-card__text">En couple</span>
+                  </label>
+                  <label class="choice-card">
+                    <input type="radio" name="vit_avec" value="Avec un autre membre de la famille">
+                    <span class="choice-card__text">Avec un autre membre de la famille</span>
+                  </label>
+                  <label class="choice-card">
+                    <input type="radio" name="vit_avec" value="En colocation">
+                    <span class="choice-card__text">En colocation</span>
+                  </label>
+                </div>
+                <p class="field-error" id="error-vit_avec" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <!-- Q8 : Coordonnées de la personne qui accueillera (si proche/pro) -->
+            <div class="field-group" data-if-field="qui_remplit" data-if-values="Un proche (enfant, famille, ami)|Un professionnel (aide à domicile, CCAS, assistante sociale…)">
+              <label for="accueillant_coordonnees" class="field-label">Nom, âge et coordonnées de la personne qui accueillera</label>
+              <textarea id="accueillant_coordonnees" name="accueillant_coordonnees" class="field-textarea" style="min-height:7rem;" placeholder="Nom, âge, adresse, téléphone…"></textarea>
+            </div>
+
+            <div class="step-pager">
+              <span class="step-pager__info">Étape 1 sur 5</span>
+              <button type="button" class="btn-step-next" data-next-step="etape-2">Étape suivante : Le logement →</button>
+            </div>
+          </fieldset>
+
+          <!-- ============================================================
+               ÉTAPE 2 — LE LOGEMENT
+               ============================================================ -->
+          <fieldset id="etape-2" class="form-section-card form-section-card--coral" style="border-top:none;border-right:none;border-bottom:none;">
+            <div class="form-section-card__header">
+              <span class="form-section-card__num" aria-hidden="true">2</span>
+              <legend class="form-section-card__title">Le logement</legend>
+            </div>
+
+            <!-- Q9 : Commune -->
+            <div class="field-group">
+              <span class="field-label">Commune<span class="field-required">*</span></span>
+              <div class="communes-picker" data-communes-picker data-source="ariege" data-name="commune">
+                <div class="communes-picker__bar">
+                  <input type="text" class="field-control commune-search" placeholder="Rechercher une commune en Ariège…" autocomplete="off" aria-label="Rechercher une commune">
+                  <button type="button" class="communes-picker__add-btn" tabindex="-1">+ Ajouter</button>
+                </div>
+                <ul class="commune-suggestions" role="listbox" hidden></ul>
+                <ul class="selected-communes" aria-live="polite"></ul>
+                <input type="hidden" name="commune" required>
+              </div>
+              <p class="field-error" id="error-commune" aria-live="polite"></p>
+            </div>
+
+            <div class="field-grid">
+              <!-- Q10 : Type de logement -->
+              <div class="field-group" data-required-group="type_logement">
+                <span class="field-label">Type de logement<span class="field-required">*</span></span>
+                <div class="choice-grid choice-grid--1">
+                  <label class="choice-card">
+                    <input type="radio" name="type_logement" value="Maison">
+                    <span class="choice-card__text">Maison</span>
+                  </label>
+                  <label class="choice-card">
+                    <input type="radio" name="type_logement" value="Appartement">
+                    <span class="choice-card__text">Appartement</span>
+                  </label>
+                </div>
+                <p class="field-error" id="error-type_logement" aria-live="polite"></p>
+              </div>
+
+              <!-- Q11 : Statut d'occupation -->
+              <div class="field-group" data-required-group="statut_occupation">
+                <span class="field-label">Vous êtes…</span>
+                <div class="choice-grid choice-grid--1">
+                  <label class="choice-card">
+                    <input type="radio" name="statut_occupation" value="Propriétaire">
+                    <span class="choice-card__text">Propriétaire</span>
+                  </label>
+                  <label class="choice-card">
+                    <input type="radio" name="statut_occupation" value="Locataire du parc privé">
+                    <span class="choice-card__text">Locataire du parc privé</span>
+                  </label>
+                  <label class="choice-card">
+                    <input type="radio" name="statut_occupation" value="Locataire HLM">
+                    <span class="choice-card__text">Locataire HLM</span>
+                  </label>
+                </div>
+                <p class="field-hint">Si vous êtes locataire, l’accord du bailleur peut être nécessaire.</p>
+                <p class="field-error" id="error-statut_occupation" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <!-- Q12 : La chambre proposée -->
+            <div class="field-group" data-required-group="chambre_proposee">
+              <span class="field-label">La chambre proposée<span class="field-required">*</span></span>
+              <div class="choice-grid">
+                <label class="choice-card"><input type="checkbox" name="chambre_proposee" value="Meublée"><span class="choice-card__text">Meublée</span></label>
+                <label class="choice-card"><input type="checkbox" name="chambre_proposee" value="Ferme à clé"><span class="choice-card__text">Ferme à clé</span></label>
+                <label class="choice-card"><input type="checkbox" name="chambre_proposee" value="Chauffée"><span class="choice-card__text">Chauffée</span></label>
+                <label class="choice-card"><input type="checkbox" name="chambre_proposee" value="Avec point d’eau"><span class="choice-card__text">Avec point d’eau</span></label>
+                <label class="choice-card"><input type="checkbox" name="chambre_proposee" value="Salle de bain privée"><span class="choice-card__text">Salle de bain privée</span></label>
+                <label class="choice-card"><input type="checkbox" name="chambre_proposee" value="WC privé"><span class="choice-card__text">WC privé</span></label>
+              </div>
+              <p class="field-error" id="error-chambre_proposee" aria-live="polite"></p>
+            </div>
+
+            <div class="field-grid">
+              <!-- Q13 : Internet -->
+              <div class="field-group" data-required-group="acces_internet">
+                <span class="field-label">Accès internet (wifi)</span>
+                <div class="choice-grid choice-grid--1">
+                  <label class="choice-card"><input type="radio" name="acces_internet" value="Oui"><span class="choice-card__text">Oui</span></label>
+                  <label class="choice-card"><input type="radio" name="acces_internet" value="Non"><span class="choice-card__text">Non</span></label>
+                  <label class="choice-card"><input type="radio" name="acces_internet" value="Possible à installer"><span class="choice-card__text">Possible à installer</span></label>
+                </div>
+                <p class="field-error" id="error-acces_internet" aria-live="polite"></p>
+              </div>
+
+              <!-- Q15 : Stationnement -->
+              <div class="field-group" data-required-group="stationnement">
+                <span class="field-label">Stationnement possible pour le jeune</span>
+                <div class="choice-grid">
+                  <label class="choice-card"><input type="radio" name="stationnement" value="Oui"><span class="choice-card__text">Oui</span></label>
+                  <label class="choice-card"><input type="radio" name="stationnement" value="Non"><span class="choice-card__text">Non</span></label>
+                </div>
+                <p class="field-error" id="error-stationnement" aria-live="polite"></p>
+              </div>
+
+              <!-- Q16 : Animaux -->
+              <div class="field-group" data-required-group="animaux_maison">
+                <span class="field-label">Animaux à la maison</span>
+                <div class="choice-grid">
+                  <label class="choice-card"><input type="radio" name="animaux_maison" value="Aucun"><span class="choice-card__text">Aucun</span></label>
+                  <label class="choice-card"><input type="radio" name="animaux_maison" value="Chat"><span class="choice-card__text">Chat</span></label>
+                  <label class="choice-card"><input type="radio" name="animaux_maison" value="Chien"><span class="choice-card__text">Chien</span></label>
+                  <label class="choice-card"><input type="radio" name="animaux_maison" value="Autre"><span class="choice-card__text">Autre</span></label>
+                </div>
+                <p class="field-error" id="error-animaux_maison" aria-live="polite"></p>
+              </div>
+
+              <!-- Q17 : Tabac -->
+              <div class="field-group" data-required-group="tabac_maison">
+                <span class="field-label">Le tabac chez vous</span>
+                <div class="choice-grid choice-grid--1">
+                  <label class="choice-card"><input type="radio" name="tabac_maison" value="Non-fumeur, pas de tabac à la maison"><span class="choice-card__text">Non-fumeur, pas de tabac à la maison</span></label>
+                  <label class="choice-card"><input type="radio" name="tabac_maison" value="Je fume"><span class="choice-card__text">Je fume</span></label>
+                  <label class="choice-card"><input type="radio" name="tabac_maison" value="J’accepte un jeune fumeur (à l’extérieur)"><span class="choice-card__text">J’accepte un jeune fumeur (à l’extérieur)</span></label>
+                </div>
+                <p class="field-error" id="error-tabac_maison" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <!-- Q14 : Transports à proximité -->
+            <div class="field-group">
+              <span class="field-label">Transports à proximité</span>
+              <div class="choice-grid">
+                <label class="choice-card"><input type="checkbox" name="transports_proximite" value="Bus ou car à moins de 10 min à pied"><span class="choice-card__text">Bus ou car à moins de 10 min à pied</span></label>
+                <label class="choice-card"><input type="checkbox" name="transports_proximite" value="Gare à moins de 15 min à pied"><span class="choice-card__text">Gare à moins de 15 min à pied</span></label>
+                <label class="choice-card"><input type="checkbox" name="transports_proximite" value="Commerces à pied"><span class="choice-card__text">Commerces à pied</span></label>
+                <label class="choice-card"><input type="checkbox" name="transports_proximite" value="Rien à pied (voiture nécessaire)"><span class="choice-card__text">Rien à pied (voiture nécessaire)</span></label>
+              </div>
+            </div>
+
+            <!-- Q18 : Photo de la chambre -->
+            <div class="field-group field-file">
+              <label for="photo_chambre" class="field-label">Photo de la chambre (facultatif)</label>
+              <input type="file" id="photo_chambre" name="photo_chambre" accept="image/*">
+              <p class="field-hint">Une photo aide à présenter le logement. Format image (jpg, png…).</p>
+            </div>
+
+            <div class="step-pager">
+              <button type="button" class="btn-step-prev" data-prev-step="etape-1">← Étape précédente</button>
+              <span class="step-pager__info">Étape 2 sur 5</span>
+              <button type="button" class="btn-step-next" data-next-step="etape-3">Étape suivante : Le projet →</button>
+            </div>
+          </fieldset>
+
+          <!-- ============================================================
+               ÉTAPE 3 — LE PROJET
+               ============================================================ -->
+          <fieldset id="etape-3" class="form-section-card" style="border-top:none;border-right:none;border-bottom:none;">
+            <div class="form-section-card__header">
+              <span class="form-section-card__num" aria-hidden="true">3</span>
+              <legend class="form-section-card__title">Le projet</legend>
+            </div>
+
+            <!-- Q19 : Pourquoi accueillir ? (3 max, obligatoire) -->
+            <div class="field-group" data-max-check="3" data-required-group="motifs_accueil">
+              <span class="field-label">Pourquoi accueillir un jeune ? (3 réponses maximum)<span class="field-required">*</span></span>
+              <p class="field-hint" data-max-hint>Vous pouvez en choisir 3 maximum (0 / 3 sélectionné).</p>
+              <div class="choice-grid">
+                <label class="choice-card"><input type="checkbox" name="motifs_accueil" value="Ne plus être seul(e)"><span class="choice-card__text">Ne plus être seul(e)</span></label>
+                <label class="choice-card"><input type="checkbox" name="motifs_accueil" value="Me sentir en sécurité, une présence la nuit"><span class="choice-card__text">Me sentir en sécurité, une présence la nuit</span></label>
+                <label class="choice-card"><input type="checkbox" name="motifs_accueil" value="Partager, échanger, transmettre"><span class="choice-card__text">Partager, échanger, transmettre</span></label>
+                <label class="choice-card"><input type="checkbox" name="motifs_accueil" value="Aider un jeune à se loger"><span class="choice-card__text">Aider un jeune à se loger</span></label>
+                <label class="choice-card"><input type="checkbox" name="motifs_accueil" value="Un complément de revenu"><span class="choice-card__text">Un complément de revenu</span></label>
+                <label class="choice-card"><input type="checkbox" name="motifs_accueil" value="Un coup de main au quotidien"><span class="choice-card__text">Un coup de main au quotidien</span></label>
+              </div>
+              <p class="field-error" id="error-motifs_accueil" aria-live="polite"></p>
+            </div>
+
+            <div class="field-grid">
+              <!-- Q20 : Attentes de la cohabitation -->
+              <div class="field-group" data-required-group="attentes_cohabitation">
+                <span class="field-label">Ce que vous attendez de la cohabitation<span class="field-required">*</span></span>
+                <div class="choice-grid choice-grid--1">
+                  <label class="choice-card"><input type="radio" name="attentes_cohabitation" value="Une présence discrète, chacun sa vie"><span class="choice-card__text">Une présence discrète, chacun sa vie</span></label>
+                  <label class="choice-card"><input type="radio" name="attentes_cohabitation" value="Partager quelques moments (repas, discussions)"><span class="choice-card__text">Partager quelques moments (repas, discussions)</span></label>
+                  <label class="choice-card"><input type="radio" name="attentes_cohabitation" value="Partager beaucoup de choses ensemble"><span class="choice-card__text">Partager beaucoup de choses ensemble</span></label>
+                </div>
+                <p class="field-error" id="error-attentes_cohabitation" aria-live="polite"></p>
+              </div>
+
+              <!-- Q21 : Formule envisagée -->
+              <div class="field-group" data-required-group="formule_envisagee">
+                <span class="field-label">La formule envisagée</span>
+                <div class="choice-grid choice-grid--1">
+                  <label class="choice-card"><input type="radio" name="formule_envisagee" value="Solidaire : peu ou pas de loyer, avec une présence et des petits services"><span class="choice-card__text">Solidaire : peu ou pas de loyer, avec une présence et des petits services</span></label>
+                  <label class="choice-card"><input type="radio" name="formule_envisagee" value="Conviviale : un loyer modéré, plus d’indépendance"><span class="choice-card__text">Conviviale : un loyer modéré, plus d’indépendance</span></label>
+                  <label class="choice-card"><input type="radio" name="formule_envisagee" value="Je ne sais pas encore"><span class="choice-card__text">Je ne sais pas encore</span></label>
+                </div>
+                <p class="field-hint">Retrouvez le détail des formules sur <a href="formules.html" style="color:var(--color-teal-dark);font-weight:700;">la page des formules</a>.</p>
+                <p class="field-error" id="error-formule_envisagee" aria-live="polite"></p>
+              </div>
+
+              <!-- Q22 : Contrepartie financière -->
+              <div class="field-group" data-required-group="contrepartie">
+                <span class="field-label">Contrepartie financière souhaitée (€/mois)</span>
+                <div class="choice-grid">
+                  <label class="choice-card"><input type="radio" name="contrepartie" value="0 €"><span class="choice-card__text">0 €</span></label>
+                  <label class="choice-card"><input type="radio" name="contrepartie" value="Moins de 100 €"><span class="choice-card__text">Moins de 100 €</span></label>
+                  <label class="choice-card"><input type="radio" name="contrepartie" value="100 à 200 €"><span class="choice-card__text">100 à 200 €</span></label>
+                  <label class="choice-card"><input type="radio" name="contrepartie" value="200 à 300 €"><span class="choice-card__text">200 à 300 €</span></label>
+                  <label class="choice-card"><input type="radio" name="contrepartie" value="À discuter"><span class="choice-card__text">À discuter</span></label>
+                </div>
+                <p class="field-error" id="error-contrepartie" aria-live="polite"></p>
+              </div>
+
+              <!-- Q25 : Durée souhaitée -->
+              <div class="field-group" data-required-group="duree_souhaitee">
+                <span class="field-label">Durée souhaitée</span>
+                <div class="choice-grid choice-grid--1">
+                  <label class="choice-card"><input type="radio" name="duree_souhaitee" value="Quelques mois"><span class="choice-card__text">Quelques mois</span></label>
+                  <label class="choice-card"><input type="radio" name="duree_souhaitee" value="Une année scolaire (sept. → juin)"><span class="choice-card__text">Une année scolaire (sept. → juin)</span></label>
+                  <label class="choice-card"><input type="radio" name="duree_souhaitee" value="Un an ou plus"><span class="choice-card__text">Un an ou plus</span></label>
+                  <label class="choice-card"><input type="radio" name="duree_souhaitee" value="Indifférent"><span class="choice-card__text">Indifférent</span></label>
+                </div>
+                <p class="field-error" id="error-duree_souhaitee" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <!-- Q24 : Disponible à partir de -->
+            <div class="field-group">
+              <label for="disponible_a_partir" class="field-label">Disponible à partir de<span class="field-required">*</span></label>
+              <input type="date" id="disponible_a_partir" name="disponible_a_partir" class="field-control" required>
+              <p class="field-error" id="error-disponible_a_partir" aria-live="polite"></p>
+            </div>
+
+            <!-- Q23 : Petits services souhaités (jamais de soins) -->
+            <div class="field-group">
+              <span class="field-label">Petits services que vous aimeriez (jamais de soins)</span>
+              <div class="choice-grid">
+                <label class="choice-card"><input type="checkbox" name="services_souhaites" value="Présence le soir"><span class="choice-card__text">Présence le soir</span></label>
+                <label class="choice-card"><input type="checkbox" name="services_souhaites" value="Courses"><span class="choice-card__text">Courses</span></label>
+                <label class="choice-card"><input type="checkbox" name="services_souhaites" value="Aide avec le numérique"><span class="choice-card__text">Aide avec le numérique</span></label>
+                <label class="choice-card"><input type="checkbox" name="services_souhaites" value="Petit bricolage ou jardin"><span class="choice-card__text">Petit bricolage ou jardin</span></label>
+                <label class="choice-card"><input type="checkbox" name="services_souhaites" value="Accompagnement en promenade"><span class="choice-card__text">Accompagnement en promenade</span></label>
+                <label class="choice-card"><input type="checkbox" name="services_souhaites" value="Autre"><span class="choice-card__text">Autre</span></label>
+                <label class="choice-card"><input type="checkbox" name="services_souhaites" value="Aucun" data-exclusive><span class="choice-card__text">Aucun</span></label>
+              </div>
+            </div>
+
+            <div class="step-pager">
+              <button type="button" class="btn-step-prev" data-prev-step="etape-2">← Étape précédente</button>
+              <span class="step-pager__info">Étape 3 sur 5</span>
+              <button type="button" class="btn-step-next" data-next-step="etape-4">Étape suivante : Le quotidien →</button>
+            </div>
+          </fieldset>
+
+          <!-- ============================================================
+               ÉTAPE 4 — LE QUOTIDIEN
+               ============================================================ -->
+          <fieldset id="etape-4" class="form-section-card form-section-card--violet" style="border-top:none;border-right:none;border-bottom:none;">
+            <div class="form-section-card__header">
+              <span class="form-section-card__num" aria-hidden="true">4</span>
+              <legend class="form-section-card__title">Le quotidien</legend>
+            </div>
+
+            <div class="field-grid">
+              <!-- Q26 : Rythme -->
+              <div class="field-group" data-required-group="rythme">
+                <span class="field-label">Votre rythme</span>
+                <div class="choice-grid choice-grid--1">
+                  <label class="choice-card"><input type="radio" name="rythme" value="Lève-tôt, couche-tôt"><span class="choice-card__text">Lève-tôt, couche-tôt</span></label>
+                  <label class="choice-card"><input type="radio" name="rythme" value="Plutôt couche-tard"><span class="choice-card__text">Plutôt couche-tard</span></label>
+                  <label class="choice-card"><input type="radio" name="rythme" value="Variable"><span class="choice-card__text">Variable</span></label>
+                </div>
+                <p class="field-error" id="error-rythme" aria-live="polite"></p>
+              </div>
+
+              <!-- Q27 : Repas -->
+              <div class="field-group" data-required-group="repas">
+                <span class="field-label">Les repas</span>
+                <div class="choice-grid choice-grid--1">
+                  <label class="choice-card"><input type="radio" name="repas" value="Chacun pour soi"><span class="choice-card__text">Chacun pour soi</span></label>
+                  <label class="choice-card"><input type="radio" name="repas" value="Quelques repas ensemble par semaine"><span class="choice-card__text">Quelques repas ensemble par semaine</span></label>
+                  <label class="choice-card"><input type="radio" name="repas" value="Volontiers tous les soirs"><span class="choice-card__text">Volontiers tous les soirs</span></label>
+                </div>
+                <p class="field-error" id="error-repas" aria-live="polite"></p>
+              </div>
+
+              <!-- Q28 : Invités -->
+              <div class="field-group" data-required-group="invites">
+                <span class="field-label">Visites et invités du jeune</span>
+                <div class="choice-grid choice-grid--1">
+                  <label class="choice-card"><input type="radio" name="invites" value="Pas d’invités"><span class="choice-card__text">Pas d’invités</span></label>
+                  <label class="choice-card"><input type="radio" name="invites" value="En journée, en me prévenant"><span class="choice-card__text">En journée, en me prévenant</span></label>
+                  <label class="choice-card"><input type="radio" name="invites" value="À discuter"><span class="choice-card__text">À discuter</span></label>
+                </div>
+                <p class="field-error" id="error-invites" aria-live="polite"></p>
+              </div>
+
+              <!-- Q29 : Retours tardifs -->
+              <div class="field-group" data-required-group="absences">
+                <span class="field-label">Retours tardifs et week-ends absents</span>
+                <div class="choice-grid choice-grid--1">
+                  <label class="choice-card"><input type="radio" name="absences" value="Aucun problème"><span class="choice-card__text">Aucun problème</span></label>
+                  <label class="choice-card"><input type="radio" name="absences" value="Je préfère être prévenu(e)"><span class="choice-card__text">Je préfère être prévenu(e)</span></label>
+                  <label class="choice-card"><input type="radio" name="absences" value="Je préfère un jeune présent le soir et les week-end"><span class="choice-card__text">Je préfère un jeune présent le soir et les week-end</span></label>
+                </div>
+                <p class="field-error" id="error-absences" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <!-- Q30 : Centres d'intérêt -->
+            <div class="field-group">
+              <span class="field-label">Vos centres d’intérêt</span>
+              <div class="choice-grid">
+                <label class="choice-card"><input type="checkbox" name="centres_interet" value="Cuisine"><span class="choice-card__text">Cuisine</span></label>
+                <label class="choice-card"><input type="checkbox" name="centres_interet" value="Jardinage"><span class="choice-card__text">Jardinage</span></label>
+                <label class="choice-card"><input type="checkbox" name="centres_interet" value="Lecture"><span class="choice-card__text">Lecture</span></label>
+                <label class="choice-card"><input type="checkbox" name="centres_interet" value="Musique"><span class="choice-card__text">Musique</span></label>
+                <label class="choice-card"><input type="checkbox" name="centres_interet" value="Jeux de société"><span class="choice-card__text">Jeux de société</span></label>
+                <label class="choice-card"><input type="checkbox" name="centres_interet" value="Sport, marche"><span class="choice-card__text">Sport, marche</span></label>
+                <label class="choice-card"><input type="checkbox" name="centres_interet" value="Nature, animaux"><span class="choice-card__text">Nature, animaux</span></label>
+                <label class="choice-card"><input type="checkbox" name="centres_interet" value="Numérique"><span class="choice-card__text">Numérique</span></label>
+                <label class="choice-card"><input type="checkbox" name="centres_interet" value="Culture, sorties"><span class="choice-card__text">Culture, sorties</span></label>
+                <label class="choice-card"><input type="checkbox" name="centres_interet" value="Bricolage"><span class="choice-card__text">Bricolage</span></label>
+                <label class="choice-card"><input type="checkbox" name="centres_interet" value="Autre"><span class="choice-card__text">Autre</span></label>
+              </div>
+            </div>
+
+            <div class="field-grid">
+              <!-- Q31 : Le jeune idéal -->
+              <div class="field-group">
+                <label for="jeune_ideal" class="field-label">Le jeune idéal, en quelques mots</label>
+                <input type="text" id="jeune_ideal" name="jeune_ideal" class="field-control" placeholder="Ex. studieux, discret, aime la cuisine…">
+              </div>
+
+              <!-- Q32 : Autre chose à nous dire -->
+              <div class="field-group">
+                <label for="autre_chose" class="field-label">Une autre chose à nous dire ? (contraintes, souhaits)</label>
+                <textarea id="autre_chose" name="autre_chose" class="field-textarea" style="min-height:7rem;"></textarea>
+              </div>
+            </div>
+            <p class="field-hint">Pas besoin de détailler votre santé ici : nous en parlerons lors de la visite ou de l’appel.</p>
+
+            <div class="step-pager">
+              <button type="button" class="btn-step-prev" data-prev-step="etape-3">← Étape précédente</button>
+              <span class="step-pager__info">Étape 4 sur 5</span>
+              <button type="button" class="btn-step-next" data-next-step="etape-5">Étape suivante : Pour finir →</button>
+            </div>
+          </fieldset>
+
+          <!-- ============================================================
+               ÉTAPE 5 — POUR FINIR
+               ============================================================ -->
+          <fieldset id="etape-5" class="form-section-card form-section-card--coral" style="border-top:none;border-right:none;border-bottom:none;">
+            <div class="form-section-card__header">
+              <span class="form-section-card__num" aria-hidden="true">5</span>
+              <legend class="form-section-card__title">Pour finir</legend>
+            </div>
+            <div class="step-pager step-pager--top">
+              <button type="button" class="btn-step-prev" data-prev-step="etape-4">← Revenir au quotidien</button>
+              <span class="step-pager__info">Étape 5 sur 5 — Dernière étape</span>
+            </div>
+
+            <!-- Q33 : Comment avez-vous connu COAB ? -->
+            <div class="field-group" data-required-group="source_connaissance">
+              <span class="field-label">Comment avez-vous connu COAB ?</span>
+              <div class="choice-grid">
+                <label class="choice-card"><input type="radio" name="source_connaissance" value="Bouche-à-oreille"><span class="choice-card__text">Bouche-à-oreille</span></label>
+                <label class="choice-card"><input type="radio" name="source_connaissance" value="Presse, radio"><span class="choice-card__text">Presse, radio</span></label>
+                <label class="choice-card"><input type="radio" name="source_connaissance" value="Réseaux sociaux"><span class="choice-card__text">Réseaux sociaux</span></label>
+                <label class="choice-card"><input type="radio" name="source_connaissance" value="Événement, atelier"><span class="choice-card__text">Événement, atelier</span></label>
+                <label class="choice-card"><input type="radio" name="source_connaissance" value="Mairie, CCAS"><span class="choice-card__text">Mairie, CCAS</span></label>
+                <label class="choice-card"><input type="radio" name="source_connaissance" value="Professionnel (aide à domicile, médecin…)"><span class="choice-card__text">Professionnel (aide à domicile, médecin…)</span></label>
+                <label class="choice-card"><input type="radio" name="source_connaissance" value="Autre"><span class="choice-card__text">Autre</span></label>
+              </div>
+              <p class="field-error" id="error-source_connaissance" aria-live="polite"></p>
+            </div>
+
+            <!-- Q34 : Disponibilités pour un appel -->
+            <div class="field-group">
+              <span class="field-label">Vos disponibilités pour un appel</span>
+              <div class="choice-grid">
+                <label class="choice-card"><input type="checkbox" name="disponibilites_appel" value="Matin"><span class="choice-card__text">Matin</span></label>
+                <label class="choice-card"><input type="checkbox" name="disponibilites_appel" value="Après-midi"><span class="choice-card__text">Après-midi</span></label>
+                <label class="choice-card"><input type="checkbox" name="disponibilites_appel" value="Fin de journée"><span class="choice-card__text">Fin de journée</span></label>
+              </div>
+            </div>
+
+            <div class="rgpd-box">
+              <h4>Protection des données personnelles</h4>
+              <p style="margin:0;">
+                COAB utilise vos informations pour étudier votre demande et vous recontacter. Vous pouvez exercer vos droits (accès, modification, suppression) à tout moment en écrivant à
+                <a href="mailto:coab.ariege@gmail.com" style="color:var(--color-teal-dark);font-weight:700;">coab.ariege@gmail.com</a>.
+                Consultez la <a href="politique-confidentialite.html" style="color:var(--color-teal-dark);font-weight:700;">politique de confidentialité</a>.
+              </p>
+            </div>
+
+            <!-- Q35 : Consentement RGPD -->
+            <div class="field-group">
+              <label class="choice-card" for="consentement-rgpd">
+                <input type="checkbox" id="consentement-rgpd" name="consentement_rgpd" required>
+                <span class="choice-card__text">
+                  J’accepte que COAB conserve ces informations pour étudier ma demande et me recontacter. Elles ne sont partagées avec personne en dehors de l’association. Je peux demander leur modification ou leur suppression à tout moment en écrivant à <a href="mailto:coab.ariege@gmail.com">coab.ariege@gmail.com</a>.<span class="field-required">*</span>
+                </span>
+              </label>
+              <p class="field-error" id="error-consentement-rgpd" aria-live="polite"></p>
+            </div>
+
+            <p id="form-submit-error" class="form-submit-error" hidden role="alert"></p>
+
+            <div class="form-submit-bar">
+              <p class="form-submit-warning">En envoyant ce formulaire, vous acceptez d’être recontacté·e par COAB.</p>
+              <div class="form-submit-actions">
+                <button type="submit" class="btn-submit-primary">
+                  <span>Envoyer ma demande</span>
+                  <svg class="arrow-icon" width="53" height="28" viewBox="0 0 53 28" fill="none" aria-hidden="true">
+                    <path d="M2 14H50M50 14L38 2M50 14L38 26" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </fieldset>
+        </form>
+
+        <div id="form-confirmation" class="form-confirmation" hidden role="status" aria-live="polite">
+          <h3 class="form-confirmation__title">Merci !</h3>
+          <p style="margin:0;font-size:1.15rem;line-height:1.65;">
+            Votre demande a bien été envoyée. <strong>Nous vous rappelons sous quelques jours</strong> pour en parler et, si vous le souhaitez, pour organiser une rencontre chez vous.
+          </p>
+          <p style="margin:1rem 0 0;font-size:1.05rem;">
+            Une question avant ? Appelez le <a href="tel:+33650774627" style="color:var(--color-teal-dark);font-weight:700;">06 50 77 46 27</a> ou écrivez à
+            <a href="mailto:coab.ariege@gmail.com" style="color:var(--color-teal-dark);font-weight:700;">coab.ariege@gmail.com</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__top">
+        <a href="index.html" class="site-footer__logo" aria-label="Retour à l'accueil COAB">
+          <img src="assets/img/logo-coab-blanc.png" alt="COAB — Cohabitation intergénérationnelle solidaire" width="334" height="151">
+        </a>
+        <div class="site-footer__col">
+          <h2 class="site-footer__heading">Quoi ?</h2>
+          <ul class="site-footer__list">
+            <li><a href="formulaire-accueillants.html">J’ai une chambre libre</a></li>
+            <li><a href="formulaire-jeunes.html">Je cherche un logement</a></li>
+            <li><a href="formulaire-prescripteurs.html">Je suis prescripteur</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h2 class="site-footer__heading">Association</h2>
+          <ul class="site-footer__list">
+            <li><a href="index.html#ou">Où ?</a></li>
+            <li><a href="index.html#pourquoi">Pourquoi ?</a></li>
+            <li><a href="index.html#cadre">Le cadre</a></li>
+            <li><a href="formules.html">Les formules</a></li>
+            <li><a href="index.html#temoignages">Témoignages</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="site-footer__legal">
+        © 2026 COAB — Pour exercer vos droits sur vos données :
+        <a href="mailto:coab.ariege@gmail.com">coab.ariege@gmail.com</a> ·
+        <a href="mentions-legales.html">Mentions légales</a> ·
+        <a href="politique-confidentialite.html">Politique de confidentialité</a> ·
+        <a href="accessibilite.html">Accessibilité</a> ·
+        <a href="plan-du-site.html">Plan du site</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/v3-stepper.js" defer></script>
+  <script src="js/coab-form.js" defer></script>
+</body>
+</html>

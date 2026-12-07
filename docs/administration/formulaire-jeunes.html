@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Candidature Jeune — COAB Cohabitation intergénérationnelle solidaire</title>
+  <meta name="description" content="Formulaire de candidature jeune pour trouver une chambre chez un sénior avec COAB et le réseau Cohabilis en Ariège et partout en France.">
+  <meta name="robots" content="index, follow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@400;600;700&family=Crimson+Pro:wght@700&family=Crimson+Text:wght@400;700&family=Maven+Pro:wght@400;500;700&family=Nunito+Sans:wght@400;700;800&family=Plus+Jakarta+Sans:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/form-jeunes.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au formulaire de candidature</a>
+
+  <!-- Barre d'accessibilité + En-tête collant (identique à la page d'accueil) -->
+  <div class="site-chrome">
+    <div class="a11y-toolbar" role="region" aria-label="Outils d'accessibilité">
+      <div class="a11y-toolbar__inner">
+        <div class="a11y-toolbar__group" role="group" aria-label="Taille du texte">
+          <button type="button" class="a11y-btn a11y-btn--sm" data-font-action="decrease" aria-label="Diminuer la taille du texte">A-</button>
+          <button type="button" class="a11y-btn a11y-btn--md" data-font-action="reset" aria-label="Réinitialiser la taille du texte" aria-pressed="true">A</button>
+          <button type="button" class="a11y-btn a11y-btn--sm" data-font-action="increase" aria-label="Augmenter la taille du texte">A+</button>
+        </div>
+        <span class="a11y-toolbar__divider" aria-hidden="true"></span>
+        <button type="button" class="a11y-btn a11y-btn--contrast" data-contrast-toggle aria-pressed="false">Contraste élevé</button>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-header__logo" aria-label="COAB, cohabitation intergénérationnelle solidaire - Retour à l'accueil">
+          <img src="assets/img/logo-coab.png" alt="COAB — Cohabitation intergénérationnelle solidaire" width="144" height="65">
+        </a>
+
+        <a href="tel:+33650774627" class="phone-pill">06 50 77 46 27</a>
+
+        <nav id="primary-navigation" class="main-nav" aria-label="Navigation principale">
+          <ul class="main-nav__list">
+            <li><a href="index.html#contact" class="main-nav__link">J’ai une chambre libre</a></li>
+            <li><a href="#formulaire-jeune" class="main-nav__link" aria-current="page">Je cherche un logement</a></li>
+            <li><a href="index.html#contact" class="main-nav__link">Je suis prescripteur</a></li>
+          </ul>
+        </nav>
+
+        <a href="index.html#faq" class="faq-nav-link">Questions fréquentes</a>
+      </div>
+    </header>
+  </div>
+
+  <main id="main-content" class="page-main page-form-jeunes">
+    <!-- En-tête éditorial reprenant la composition Hero de la page d'accueil -->
+    <section class="form-hero" aria-labelledby="page-title">
+      <a href="index.html" class="form-hero__back">
+        <span aria-hidden="true">←</span> Retour à l’accueil COAB
+      </a>
+
+      <div class="form-hero__grid">
+        <div class="form-hero__media">
+          <img src="assets/img/cta-jeune.png" alt="Jeune candidate à la cohabitation intergénérationnelle" width="240" height="320">
+        </div>
+
+        <div>
+          <span class="form-hero__eyebrow">Parcours Jeunes · Réseau Cohabilis</span>
+          <h1 id="page-title" class="form-hero__title">Je cherche un logement</h1>
+          <p class="form-hero__lead">
+            Complétez votre dossier de candidature pour cohabiter chez un·e sénior avec l’accompagnement de <strong>Coab</strong> et du réseau <strong>Cohabilis</strong>. Chaque information nous aide à trouver l’hébergeur qui correspond à votre rythme et à vos attentes.
+          </p>
+          <p class="form-hero__required-note">
+            Les champs marqués d’un astérisque (<span class="field-required">*</span>) sont obligatoires. <strong>Attention : seuls les dossiers validés seront pris en compte.</strong>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Panneau lavande principal du formulaire -->
+    <section id="formulaire-jeune" aria-label="Formulaire de candidature jeunes">
+      <div class="lavender-panel lavender-panel--form">
+        <h2 class="display-title display-title--form-banner">Mon dossier</h2>
+
+        <!-- Navigation rapide des 5 rubriques -->
+        <nav class="form-stepper" aria-label="Étapes du formulaire">
+          <button type="button" class="form-stepper__step" data-step-target="etape-1" aria-current="step">
+            <span class="form-stepper__num">1</span>
+            <span class="form-stepper__label">Identité &amp; contact</span>
+          </button>
+          <button type="button" class="form-stepper__step" data-step-target="etape-2">
+            <span class="form-stepper__num">2</span>
+            <span class="form-stepper__label">Projet &amp; communes</span>
+          </button>
+          <button type="button" class="form-stepper__step" data-step-target="etape-3">
+            <span class="form-stepper__num">3</span>
+            <span class="form-stepper__label">Situation &amp; aides</span>
+          </button>
+          <button type="button" class="form-stepper__step" data-step-target="etape-4">
+            <span class="form-stepper__num">4</span>
+            <span class="form-stepper__label">Présentation</span>
+          </button>
+          <button type="button" class="form-stepper__step" data-step-target="etape-5">
+            <span class="form-stepper__num">5</span>
+            <span class="form-stepper__label">Validation &amp; RGPD</span>
+          </button>
+        </nav>
+
+        <form id="form-candidature-jeune" novalidate>
+          <!-- ==============================================================
+               RUBRIQUE 1 : IDENTITÉ, DOMICILIATION & PROFIL
+               ============================================================== -->
+          <fieldset id="etape-1" class="form-section-card" style="border-top:none;border-right:none;border-bottom:none;">
+            <div class="form-section-card__header">
+              <span class="form-section-card__num" aria-hidden="true">1</span>
+              <legend class="form-section-card__title">Identité et coordonnées</legend>
+            </div>
+
+            <!-- Prénom et Nom* -->
+            <div class="field-group">
+              <span class="field-label">Prénom et Nom<span class="field-required">*</span></span>
+              <div class="field-grid">
+                <div>
+                  <label for="prenom" class="field-hint">Prénom<span class="field-required">*</span></label>
+                  <input type="text" id="prenom" name="prenom" class="field-control" autocomplete="given-name" required>
+                  <p class="field-error" id="error-prenom" aria-live="polite"></p>
+                </div>
+                <div>
+                  <label for="nom" class="field-hint">Nom<span class="field-required">*</span></label>
+                  <input type="text" id="nom" name="nom" class="field-control" autocomplete="family-name" required>
+                  <p class="field-error" id="error-nom" aria-live="polite"></p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Adresse actuelle (domiciliation)* -->
+            <div class="field-group">
+              <span class="field-label">Adresse actuelle (domiciliation)<span class="field-required">*</span></span>
+
+              <div style="margin-bottom: 1rem;">
+                <label for="adresse" class="field-hint">Adresse<span class="field-required">*</span></label>
+                <input type="text" id="adresse" name="adresse" class="field-control" autocomplete="street-address" required>
+                <p class="field-error" id="error-adresse" aria-live="polite"></p>
+              </div>
+
+              <div style="margin-bottom: 1rem;">
+                <label for="complement-adresse" class="field-hint">Complément d'adresse</label>
+                <input type="text" id="complement-adresse" name="complement_adresse" class="field-control" autocomplete="address-line2">
+              </div>
+
+              <div class="field-grid field-grid--3">
+                <div>
+                  <label for="ville" class="field-hint">Ville<span class="field-required">*</span></label>
+                  <input type="text" id="ville" name="ville" class="field-control" autocomplete="address-level2" required>
+                  <p class="field-error" id="error-ville" aria-live="polite"></p>
+                </div>
+                <div>
+                  <label for="code-postal" class="field-hint">Code postal<span class="field-required">*</span></label>
+                  <input type="text" id="code-postal" name="code_postal" class="field-control" autocomplete="postal-code" inputmode="numeric" required>
+                  <p class="field-error" id="error-cp" aria-live="polite"></p>
+                </div>
+                <div>
+                  <label for="pays" class="field-hint">Pays</label>
+                  <input type="text" id="pays" name="pays" class="field-control" autocomplete="country-name" value="France">
+                </div>
+              </div>
+            </div>
+
+            <!-- Email* & Numéro de téléphone* -->
+            <div class="field-grid">
+              <div class="field-group">
+                <label for="email" class="field-label">Email<span class="field-required">*</span></label>
+                <input type="email" id="email" name="email" class="field-control" autocomplete="email" placeholder="exemple@domaine.fr" required>
+                <p class="field-error" id="error-email" aria-live="polite"></p>
+              </div>
+
+              <div class="field-group">
+                <label for="telephone" class="field-label">Numéro de téléphone<span class="field-required">*</span></label>
+                <div class="phone-input-wrap">
+                  <span class="phone-prefix" aria-hidden="true">+33</span>
+                  <input type="tel" id="telephone" name="telephone" class="field-control" autocomplete="tel-national" placeholder="6 12 34 56 78" required>
+                </div>
+                <p class="field-error" id="error-telephone" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <!-- Date de naissance* & Genre* -->
+            <div class="field-grid">
+              <div class="field-group">
+                <label for="date-naissance" class="field-label">Quelle est votre date de naissance ?<span class="field-required">*</span></label>
+                <input type="date" id="date-naissance" name="date_naissance" class="field-control" autocomplete="bday" required>
+                <p class="field-error" id="error-naissance" aria-live="polite"></p>
+              </div>
+
+              <div class="field-group">
+                <label for="genre" class="field-label">Quel est le genre dans lequel vous vous reconnaissez ?<span class="field-required">*</span></label>
+                <select id="genre" name="genre" class="field-select" required>
+                  <option value="">Sélectionnez une option…</option>
+                  <option value="femme">Femme</option>
+                  <option value="homme">Homme</option>
+                  <option value="non-binaire">Non-binaire</option>
+                  <option value="ne-se-prononce-pas">Je préfère ne pas répondre</option>
+                </select>
+                <p class="field-error" id="error-genre" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <!-- Nationalité & Moyen de transport -->
+            <div class="field-grid">
+              <div class="field-group">
+                <label for="nationalite" class="field-label">Quelle est votre nationalité ?</label>
+                <select id="nationalite" name="nationalite" class="field-select">
+                  <option value="">- Sélectionner -</option>
+                  <option value="Française">Française</option>
+                  <option value="Union Européenne">Ressortissant·e de l’Union Européenne</option>
+                  <option value="Hors Union Européenne">Autre nationalité (hors UE)</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="transport" class="field-label">Moyen de transport</label>
+                <select id="transport" name="moyen_transport" class="field-select">
+                  <option value="">- Sélectionner -</option>
+                  <option value="À pied / vélo">À pied / vélo</option>
+                  <option value="Transports en commun (bus, train)">Transports en commun (bus, train)</option>
+                  <option value="Voiture / deux-roues motorisé">Voiture / deux-roues motorisé</option>
+                  <option value="Covoiturage">Covoiturage</option>
+                  <option value="Autre">Autre</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- ==============================================================
+               RUBRIQUE 2 : ENGAGEMENT, LOCALISATION & MODALITÉS DU SÉJOUR
+               ============================================================== -->
+          <fieldset id="etape-2" class="form-section-card form-section-card--coral" style="border-top:none;border-right:none;border-bottom:none;">
+            <div class="form-section-card__header">
+              <span class="form-section-card__num" aria-hidden="true">2</span>
+              <legend class="form-section-card__title">Votre projet de cohabitation</legend>
+            </div>
+
+            <!-- Quel engagement auprès du senior seriez-vous prêt à prendre ?* -->
+            <div class="field-group">
+              <label for="engagement" class="field-label">Quel engagement auprès du senior seriez-vous prêt à prendre ?<span class="field-required">*</span></label>
+              <select id="engagement" name="engagement_senior" class="field-select" required>
+                <option value="">- Sélectionner -</option>
+                <option value="Formule Solidaire — présence régulière et petits services au quotidien (participation financière modérée)">
+                  Formule Solidaire — présence régulière et petits services au quotidien (participation financière modérée)
+                </option>
+                <option value="Formule Conviviale — présence plus souple et partage de moments conviviaux (participation financière plus élevée)">
+                  Formule Conviviale — présence plus souple et partage de moments conviviaux (participation financière plus élevée)
+                </option>
+                <option value="Les deux formules m'intéressent, à définir avec l'association">
+                  Les deux formules m'intéressent, à définir avec l'association
+                </option>
+              </select>
+              <p class="field-error" id="error-engagement" aria-live="polite"></p>
+            </div>
+
+            <!-- Département* -->
+            <div class="field-group">
+              <label for="departement" class="field-label">Dans quel département souhaitez vous cohabiter ?<span class="field-required">*</span></label>
+              <div class="coab-callout">
+                Pour que votre candidature soit traitée dans les meilleurs délais, merci de sélectionner le bon numéro de département qui doit correspondre à la ville où vous souhaitez demeurer. Par exemple, Paris = 75.<br>
+                En cas de doute, cette carte vous aidera à identifier la structure la plus proche de chez vous :
+                <a href="https://www.google.com/maps/d/viewer?mid=1_Cohabilis" target="_blank" rel="noopener noreferrer">Cohabilis – Google My Maps</a>
+              </div>
+              <select id="departement" name="departement" class="field-select" required>
+                <option value="">Sélectionnez un département…</option>
+                <option value="09 - Ariège" selected>09 - Ariège (COAB)</option>
+                <option value="31 - Haute-Garonne">31 - Haute-Garonne</option>
+                <option value="11 - Aude">11 - Aude</option>
+                <option value="65 - Hautes-Pyrénées">65 - Hautes-Pyrénées</option>
+                <option value="66 - Pyrénées-Orientales">66 - Pyrénées-Orientales</option>
+                <option value="75 - Paris">75 - Paris</option>
+                <option value="Autre département">Autre département du réseau Cohabilis</option>
+              </select>
+              <p class="field-error" id="error-departement" aria-live="polite"></p>
+            </div>
+
+            <!-- Ajoutez les communes souhaitées pour la cohabitation* -->
+            <div class="field-group">
+              <label for="commune-input" class="field-label">Ajoutez les communes souhaitées pour la cohabitation<span class="field-required">*</span></label>
+              <div class="communes-picker">
+                <div class="communes-picker__bar">
+                  <input type="text" id="commune-input" class="field-control" placeholder="Saisissez une commune (ex. Foix, Pamiers, Saint-Girons…)">
+                  <button type="button" id="add-commune-btn" class="communes-picker__add-btn">+ Ajouter</button>
+                </div>
+
+                <div class="quick-communes" aria-label="Communes accompagnées en Ariège">
+                  <span class="quick-communes__label">Suggestions COAB Ariège :</span>
+                  <button type="button" class="quick-commune-btn" data-quick-commune="Foix">Foix</button>
+                  <button type="button" class="quick-commune-btn" data-quick-commune="Pamiers">Pamiers</button>
+                  <button type="button" class="quick-commune-btn" data-quick-commune="Lavelanet">Lavelanet</button>
+                  <button type="button" class="quick-commune-btn" data-quick-commune="Mirepoix">Mirepoix</button>
+                  <button type="button" class="quick-commune-btn" data-quick-commune="Saint-Girons">Saint-Girons</button>
+                  <button type="button" class="quick-commune-btn" data-quick-commune="Saverdun">Saverdun</button>
+                  <button type="button" class="quick-commune-btn" data-quick-commune="Tarascon-sur-Ariège">Tarascon-sur-Ariège</button>
+                  <button type="button" class="quick-commune-btn" data-quick-commune="Mazères">Mazères</button>
+                  <button type="button" class="quick-commune-btn" data-quick-commune="Varilhes">Varilhes</button>
+                  <button type="button" class="quick-commune-btn" data-quick-commune="La Tour-du-Crieu">La Tour-du-Crieu</button>
+                </div>
+
+                <ul id="selected-communes-list" class="selected-communes" aria-live="polite"></ul>
+                <input type="hidden" id="communes-souhaitees" name="communes_souhaitees" required>
+              </div>
+              <p class="field-error" id="error-communes" aria-live="polite"></p>
+            </div>
+
+            <!-- Quand souhaitez-vous débuter* & Pour combien de temps* -->
+            <div class="field-grid">
+              <div class="field-group">
+                <label for="date-debut" class="field-label">Quand souhaitez-vous débuter la cohabitation ?<span class="field-required">*</span></label>
+                <input type="date" id="date-debut" name="date_debut" class="field-control" required>
+                <p class="field-error" id="error-debut" aria-live="polite"></p>
+              </div>
+
+              <div class="field-group">
+                <label for="duree" class="field-label">Pour combien de temps ?<span class="field-required">*</span></label>
+                <select id="duree" name="duree" class="field-select" required>
+                  <option value="">Sélectionnez une durée…</option>
+                  <option value="Moins de 3 mois">Moins de 3 mois (stage, mission courte)</option>
+                  <option value="3 à 6 mois">3 à 6 mois</option>
+                  <option value="6 à 9 mois">6 à 9 mois (année universitaire)</option>
+                  <option value="10 à 12 mois">10 à 12 mois (année complète / alternance)</option>
+                  <option value="Plus d'un an">Plus d’un an</option>
+                </select>
+                <p class="field-error" id="error-duree" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <!-- Temps de présence prévus & Contrepartie financière maximum* -->
+            <div class="field-grid">
+              <div class="field-group">
+                <label for="temps-presence" class="field-label">Quels sont vos temps de présence prévus dans le logement ?</label>
+                <select id="temps-presence" name="temps_presence" class="field-select">
+                  <option value="">Sélectionnez votre rythme…</option>
+                  <option value="En semaine uniquement (retour le week-end)">En semaine uniquement (retour ailleurs le week-end)</option>
+                  <option value="En semaine et certains week-ends">En semaine et certains week-ends</option>
+                  <option value="Toute la semaine et les week-ends">Toute la semaine et les week-ends</option>
+                  <option value="En alternance (rythme école / entreprise)">En alternance (rythme école / entreprise)</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="budget-max" class="field-label">Quelle contrepartie financière maximum êtes vous prêt à payer en échange d'une chambre chez un sénior ?<span class="field-required">*</span></label>
+                <div class="phone-input-wrap">
+                  <span class="phone-prefix" aria-hidden="true">€ / mois</span>
+                  <input type="number" id="budget-max" name="budget_max" class="field-control" min="0" max="1500" step="10" placeholder="Ex. 250" required>
+                </div>
+                <p class="field-error" id="error-budget" aria-live="polite"></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- ==============================================================
+               RUBRIQUE 3 : SITUATION & PRISE EN CHARGE DES FRAIS
+               ============================================================== -->
+          <fieldset id="etape-3" class="form-section-card form-section-card--violet" style="border-top:none;border-right:none;border-bottom:none;">
+            <div class="form-section-card__header">
+              <span class="form-section-card__num" aria-hidden="true">3</span>
+              <legend class="form-section-card__title">Votre situation &amp; prise en charge éventuelle</legend>
+            </div>
+
+            <div class="coab-callout">
+              Si vous êtes étudiant, alternant ou jeune actif, vous pouvez éventuellement bénéficier d'une prise en charge partielle des frais d'inscription. N'hésitez pas à répondre aux questions ci-dessous.
+            </div>
+
+            <!-- Quelle sera votre situation pendant la cohabitation ?* -->
+            <div class="field-group">
+              <label for="situation" class="field-label">Quelle sera votre situation pendant la cohabitation ?<span class="field-required">*</span></label>
+              <select id="situation" name="situation_cohabitation" class="field-select" required>
+                <option value="">Sélectionnez votre situation…</option>
+                <option value="Étudiant·e">Étudiant·e</option>
+                <option value="Alternant·e / Apprenti·e">Alternant·e / Apprenti·e</option>
+                <option value="Stagiaire">Stagiaire</option>
+                <option value="Jeune actif·ve (CDI, CDD, intérim)">Jeune actif·ve (CDI, CDD, intérim)</option>
+                <option value="Volontaire en Service Civique">Volontaire en Service Civique</option>
+                <option value="En recherche d'emploi / parcours d'insertion">En recherche d'emploi / parcours d'insertion</option>
+                <option value="Public orienté par les services sociaux (CTS)">Public orienté par les services sociaux (CTS)</option>
+                <option value="Autre situation">Autre situation</option>
+              </select>
+              <p class="field-error" id="error-situation" aria-live="polite"></p>
+            </div>
+
+            <!-- Et plus précisément, êtes-vous dans l'une des situations suivantes ?* -->
+            <div class="field-group">
+              <label for="situation-precise" class="field-label">Et plus précisément, êtes-vous dans l'une des situations suivantes ?<span class="field-required">*</span></label>
+              <div class="coab-callout coab-callout--important">
+                <strong>IMPORTANT :</strong> Si vous êtes dans une de ces situations, vos frais de suivi seront pris en charge en tout ou partie.
+              </div>
+              <select id="situation-precise" name="situation_precise" class="field-select" required>
+                <option value="">Sélectionnez une réponse…</option>
+                <option value="Boursier·ère sur critères sociaux (CROUS)">Boursier·ère sur critères sociaux (CROUS)</option>
+                <option value="Alternant·e / Apprenti·e (éligible aide Action Logement / OPCO)">Alternant·e / Apprenti·e (éligible aide Action Logement / OPCO)</option>
+                <option value="Jeune suivi·e par une Mission Locale / Garantie Jeunes / CEJ">Jeune suivi·e par une Mission Locale / Contrat d'Engagement Jeune (CEJ)</option>
+                <option value="Volontaire en Service Civique">Volontaire en Service Civique</option>
+                <option value="Orienté·e par un travailleur social / CCAS / Département">Orienté·e par un travailleur social / CCAS / Département</option>
+                <option value="Aucune de ces situations">Aucune de ces situations</option>
+              </select>
+              <p class="field-error" id="error-situation-precise" aria-live="polite"></p>
+            </div>
+          </fieldset>
+
+          <!-- ==============================================================
+               RUBRIQUE 4 : PRÉSENTATION & MOTIVATIONS
+               ============================================================== -->
+          <fieldset id="etape-4" class="form-section-card" style="border-top:none;border-right:none;border-bottom:none;">
+            <div class="form-section-card__header">
+              <span class="form-section-card__num" aria-hidden="true">4</span>
+              <legend class="form-section-card__title">Votre présentation</legend>
+            </div>
+
+            <p class="form-section-card__intro">
+              Nous allons maintenant vous demander de vous présenter et de nous donner quelques informations pour compléter votre dossier.<br>
+              Ces informations nous seront utiles pour trouver l'hébergeur qui correspond à votre profil et permettront à l'association en charge de votre dossier de bien comprendre votre motivation.
+            </p>
+
+            <!-- Quelles sont vos motivations pour cohabiter avec un sénior ?* -->
+            <div class="field-group">
+              <label for="motivations" class="field-label">Quelles sont vos motivations pour cohabiter avec un sénior ?<span class="field-required">*</span></label>
+              <p class="field-hint">Minimum 500 caractères - Ne pas dépasser 2 000 caractères</p>
+              <textarea id="motivations" name="motivations" class="field-textarea" minlength="500" maxlength="2000" placeholder="Expliquez pourquoi vous souhaitez vivre une cohabitation intergénérationnelle, ce que vous aimeriez partager au quotidien, votre rythme de vie…" required></textarea>
+              <div class="char-counter">
+                <span id="status-motivations" class="char-counter__status">0 / 2 000 caractères (minimum 500 requis)</span>
+                <div class="char-counter__bar" aria-hidden="true">
+                  <div id="fill-motivations" class="char-counter__fill"></div>
+                </div>
+              </div>
+              <p class="field-error" id="error-motivations" aria-live="polite"></p>
+            </div>
+
+            <!-- Quels sont vos centres d'intérêts ?* -->
+            <div class="field-group">
+              <label for="centres-interets" class="field-label">Quels sont vos centres d'intérêts ?<span class="field-required">*</span></label>
+              <p class="field-hint">Minimum 500 caractères - Ne pas dépasser 2 000 caractères</p>
+              <textarea id="centres-interets" name="centres_interets" class="field-textarea" minlength="500" maxlength="2000" placeholder="Parlez de vos passions, loisirs, études ou métier, activités culturelles, sportives, cuisine, jardinage, lecture…" required></textarea>
+              <div class="char-counter">
+                <span id="status-interets" class="char-counter__status">0 / 2 000 caractères (minimum 500 requis)</span>
+                <div class="char-counter__bar" aria-hidden="true">
+                  <div id="fill-interets" class="char-counter__fill"></div>
+                </div>
+              </div>
+              <p class="field-error" id="error-interets" aria-live="polite"></p>
+            </div>
+
+            <!-- Comment avez-vous connu la cohabitation intergénérationnelle solidaire ?* -->
+            <div class="field-grid">
+              <div class="field-group">
+                <label for="source-connaissance" class="field-label">Pour finir, comment avez-vous connu la cohabitation intergénérationnelle solidaire ?<span class="field-required">*</span></label>
+                <select id="source-connaissance" name="source_connaissance" class="field-select" required>
+                  <option value="">Sélectionnez une option…</option>
+                  <option value="recherche-internet">Recherche internet / site web COAB ou Cohabilis</option>
+                  <option value="reseaux-sociaux">Réseaux sociaux (Instagram, Facebook, LinkedIn…)</option>
+                  <option value="ecole-crous">Établissement scolaire, université, CROUS, CFA</option>
+                  <option value="mission-locale">Mission Locale, Info Jeunes, service social</option>
+                  <option value="presse">Presse, radio, télévision</option>
+                  <option value="bouche-a-oreille">Bouche à oreille / entourage</option>
+                  <option value="mutuelle">Mutuelle ou groupe de protection sociale</option>
+                  <option value="autre">Autre</option>
+                </select>
+                <p class="field-error" id="error-source" aria-live="polite"></p>
+              </div>
+
+              <div class="field-group" id="mutuelle-wrapper">
+                <label for="mutuelle-nom" class="field-label">Si vous avez connu la cohabitation intergénérationnelle par votre mutuelle ou groupe de protection sociale, pouvez-vous nous préciser lequel ?</label>
+                <input type="text" id="mutuelle-nom" name="mutuelle_nom" class="field-control" placeholder="Nom de votre mutuelle ou groupe">
+              </div>
+            </div>
+
+            <!-- Commentaires libres -->
+            <div class="field-group">
+              <label for="commentaires" class="field-label">Commentaires libres</label>
+              <p class="field-hint">N'hésitez pas à ajouter des précisions (si vous fumez, vapotez, possédez des animaux domestiques, etc.)</p>
+              <textarea id="commentaires" name="commentaires_libres" class="field-textarea" style="min-height: 7rem;" placeholder="Précisions complémentaires sur votre quotidien…"></textarea>
+            </div>
+          </fieldset>
+
+          <!-- ==============================================================
+               RUBRIQUE 5 : DROIT, PROTECTION DES DONNÉES & VALIDATION
+               ============================================================== -->
+          <fieldset id="etape-5" class="form-section-card form-section-card--coral" style="border-top:none;border-right:none;border-bottom:none;">
+            <div class="form-section-card__header">
+              <span class="form-section-card__num" aria-hidden="true">5</span>
+              <legend class="form-section-card__title">Droit et protection des données personnelles</legend>
+            </div>
+
+            <div class="rgpd-box">
+              <h4>Information RGPD</h4>
+              <p style="margin:0;">
+                Les informations recueillies à partir de ce formulaire sont nécessaires à l'instruction de votre demande. Elles sont enregistrées et transmises à l'association en charge de votre demande. Vous disposez de droits Informatique et Libertés sur les données vous concernant, que vous pouvez exercer en nous contactant via la page <a href="index.html#mentions-legales" style="color:var(--color-teal-dark);font-weight:700;text-decoration:underline;">Mentions Légales / Données Personnelles</a> ou à <a href="mailto:coab.ariege@gmail.com" style="color:var(--color-teal-dark);font-weight:700;text-decoration:underline;">coab.ariege@gmail.com</a>.
+              </p>
+            </div>
+
+            <!-- Consentement RGPD* -->
+            <div class="field-group">
+              <label class="choice-card" for="consentement-rgpd">
+                <input type="checkbox" id="consentement-rgpd" name="consentement_rgpd" required>
+                <span class="choice-card__text">
+                  J’accepte l’usage de mes coordonnées afin d’être recontacté par Cohabilis ou une association membre du réseau<span class="field-required">*</span>
+                </span>
+              </label>
+              <p class="field-error" id="error-rgpd" aria-live="polite"></p>
+            </div>
+
+            <!-- Lien par email pour modifier/compléter* -->
+            <div class="field-group">
+              <span class="field-label">Souhaitez-vous recevoir un lien par email pour modifier/compléter ce formulaire ultérieurement ?<span class="field-required">*</span></span>
+              <div class="choice-grid">
+                <label class="choice-card">
+                  <input type="radio" name="lien_modification_email" value="Oui" required>
+                  <span class="choice-card__text">
+                    <strong>Oui</strong>
+                    Recevoir un lien personnel par email pour reprendre ou compléter mon dossier.
+                  </span>
+                </label>
+                <label class="choice-card">
+                  <input type="radio" name="lien_modification_email" value="Non" required>
+                  <span class="choice-card__text">
+                    <strong>Non</strong>
+                    Je valide directement mon dossier complet maintenant.
+                  </span>
+                </label>
+              </div>
+              <p class="field-error" id="error-lien-modif" aria-live="polite"></p>
+            </div>
+
+            <!-- Barre d'envoi -->
+            <div class="form-submit-bar">
+              <p class="form-submit-warning">
+                Attention : seuls les dossiers validés seront pris en compte.
+              </p>
+
+              <div class="form-submit-actions">
+                <button type="button" id="btn-save-draft" class="btn-outline btn-outline--white">
+                  <span>Enregistrer un brouillon</span>
+                </button>
+
+                <button type="submit" class="btn-submit-primary">
+                  <span>Valider mon dossier</span>
+                  <svg class="arrow-icon" width="53" height="28" viewBox="0 0 53 28" fill="none" aria-hidden="true">
+                    <path d="M2 14H50M50 14L38 2M50 14L38 26" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <p id="draft-toast" class="coab-callout" hidden role="status" style="margin-top:1.25rem;margin-bottom:0;"></p>
+          </fieldset>
+        </form>
+
+        <!-- Bloc de confirmation affiché à la validation -->
+        <div id="form-confirmation" class="form-confirmation" hidden role="status" aria-live="polite">
+          <h3 class="form-confirmation__title">Votre dossier jeune est validé</h3>
+          <p style="margin:0;font-size:1.15rem;line-height:1.65;">
+            Merci ! Votre demande a bien été enregistrée et transmise à l’association en charge de votre département (<strong>COAB</strong> pour l’Ariège ou la structure membre du réseau <strong>Cohabilis</strong> correspondante).
+          </p>
+          <div id="confirmation-summary" class="form-confirmation__summary"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer identique à la page d'accueil -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__top">
+        <a href="index.html" class="site-footer__logo" aria-label="Retour à l'accueil COAB">
+          <img src="assets/img/logo-coab-blanc.png" alt="COAB — Cohabitation intergénérationnelle solidaire" width="334" height="151">
+        </a>
+
+        <div class="site-footer__col">
+          <h2 class="site-footer__heading">Quoi ?</h2>
+          <ul class="site-footer__list">
+            <li><a href="#formulaire-jeune">Je cherche un logement</a></li>
+            <li><a href="index.html#contact">Je propose un logement</a></li>
+            <li><a href="index.html#contact">Je suis prescripteur</a></li>
+          </ul>
+        </div>
+
+        <div class="site-footer__col">
+          <h2 class="site-footer__heading">Association</h2>
+          <ul class="site-footer__list">
+            <li><a href="index.html#ou">Où ?</a></li>
+            <li><a href="index.html#pourquoi">Pourquoi ?</a></li>
+            <li><a href="index.html#cadre">Le cadre</a></li>
+            <li><a href="index.html#temoignages">Témoignages</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="site-footer__legal">
+        © 2026 COAB — Pour exercer vos droits sur vos données :
+        <a href="mailto:coab.ariege@gmail.com">coab.ariege@gmail.com</a> ·
+        <a href="index.html#mentions-legales">Mentions légales</a> ·
+        <a href="index.html#confidentialite">Confidentialité</a> ·
+        <a href="index.html#accessibilite">Accessibilité</a> ·
+        <a href="index.html#plan-du-site">Plan du site</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/form-jeunes.js" defer></script>
+</body>
+</html>

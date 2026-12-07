@@ -1,0 +1,102 @@
+E-mail d'instructions du président de l'association COAB :
+Notes RDV 14 août 
+
+Insister sur l'inclusion, l'hébergement et la solidarité du logo 
+Toutes les photos seront des photos libres de droit des adhérents et adhérentes de Coab 
+Envoyer plusieurs versions du logo en HD 
+https://www.cohabilis.org/formulaire-jeunes/
+Je vous enverrai la charte graphique de Coab qui est en cours de préparation
+Je vais vous donner des accès au CRM de Coab chez Cohabilis 
+Automatisation de la génération des quittances de loyer 
+Centraliser les paiements a l'asso (adhésion + cotisation) depuis le site via un abonnement Stripe 
+Transmettre tous les documents légaux à intégrer dans des template 
+Note envoyée aux parties prenantes par mail apres chaque entretien mensuel
+Faire un suivi quantitatif et qualitatif via des questionnaires de suivi pour faire un rapport d'activité a la fin de l'année
+Intégrer les formulaires de satisfaction dans les suivis mensuels (envoyer les objectifs que les financeurs demandent de suivre)
+Intégrer une partie ERP ? Trouver un outil comptable connectable avec l'API pour se lier avec l'ERP
+Intégrer outil visio et messagerie 
+Ajouter d'autres comptes : bénévoles (outil formation et visites) / administrateur avec gestion de droits (Théo) / senior / jeune 
+Accessibilité (polices en plus gros pour les seniors)
+HTH ? Habitat Temporaire chez l'Habitant ? Intégrer un autre dispositif sur le site ? Sur du plus court terme pour des profils d'hébergeurs qui ne sont pas des seniors 
+
+
+Il faudrait aussi qu'on profite de la création du site pour créer des adresses email liées à l'asso, une générique + une par bénévole. 
+Ci dessous plusieurs exemples de sites d’associations proposant de la cohabitation intergénérationnelle solidaire, simplement pour vous donner une idée de ce qui existe actuellement dans le secteur et des différentes manières de présenter le dispositif 
+https://www.colette.club/cohabitation-intergenerationnelle
+https://solidaritehabitats.eu/
+https://www.digi38.org/
+https://www.timetcolette.fr/
+https://leparisolidairelyon.org/
+https://www.1toit2generations.fr/
+https://www.binome21.fr/logement/
+https://www.associationsesame.fr/11/1-toit-de-generation-cohabitation-intergenerationnelle-annecy
+https://associationlien.fr/
+https://paca.cohabilis.org/
+https://gabrielle-leo.fr/
+https://nantesrenoue.com/
+https://www.maillages.org/
+https://www.lalogitude.org/
+https://www.mieuxensemble-toulouse.fr/
+https://pressepuree64.fr/
+https://www.logement-solidaire.org/
+L’identité visuelle
+
+J'ajoute en PJ un exemple de direction artistique correspondant à ce que j’imagine pour le site Coab (fichier coabplanTravail8). Pour le moment, je souhaiterais conserver le logo actuel de Coab. En revanche, je ne souhaite pas nécessairement que le logo soit l’élément central de l’identité du site. Il n’est pas immédiatement compréhensible pour les personnes âgées, qui constituent une partie importante de notre public. Je souhaiterais donc plutôt que le site repose beaucoup sur les photographies et l’univers graphique, afin de permettre de comprendre rapidement ce qu’est la cohabitation intergénérationnelle. L’idée serait de partir sur une identité douce, chaleureuse et conviviale, avec une gamme de couleurs similaire à celle qui apparait dans le pdf.
+
+J’imagine notamment beaucoup de photographies de personnes, de logements et de situations de vie, des photos éventuellement détourées, mais traitées de manière assez contemporaine pour éviter un rendu trop institutionnel (exemple de la mamie avec les lunettes de soleil, prendre le contre pied de tous les sites qui utilisent des photos IA ou des photos institutionnelles où les modèles sourient de façon assez peu naturelle, quelques illustrations ou éléments graphiques permettant de rendre la navigation vivante et dynamique, une esthétique qui évoque davantage le lien, la rencontre et la vie quotidienne qu’une structure administrative ou médico-sociale. Aussi j'aimerais qu'il y ait une diversité de représentations qui corresponde à la réalité (personnes racisées, hommes et femmes...). L’objectif est que quelqu’un qui arrive sur le site comprenne assez rapidement, même sans lire beaucoup de texte, qu’il s’agit de personnes âgées et de jeunes qui vivent ensemble, partagent un logement et créent du lien.
+
+Les objectifs (j'ajoute la convention avec la Fondation Macif en PJ, qui contient les objectifs spécifiques du projet Coab sur les 3 prochaines années)
+prévenir l’isolement social des personnes âgées vivant à domicile 
+favoriser leur maintien à domicile dans de bonnes conditions, grâce à une présence régulière et rassurante 
+prévenir autant que possible la perte d’autonomie en favorisant les interactions sociales et la participation à la vie quotidienne 
+faciliter l’accès au logement et l’insertion sociale des jeunes 
+structurer progressivement un dispositif territorial pérenne de cohabitation intergénérationnelle solidaire en Ariège
+Le projet prévoit également des actions collectives et des ateliers intergénérationnels, ainsi qu’un travail de sensibilisation, de mise en relation, d’accompagnement et de suivi des binômes. À terme, l'idée est donc que le site puisse à la fois informer, rassurer et donner envie de se lancer dans une cohabitation, mais aussi permettre aux partenaires et aux professionnel·les du territoire de bien comprendre notre rôle.
+
+Les valeurs
+
+Pour les valeurs, je pense qu’il est préférable de rester assez proche de celles portées par le réseau Cohabilis, dont Coab est membre https://www.cohabilis.org/presentation-reseau-cohabilis-2023/ Elles sont articulées autour de quatre grands principes :
+Utilité sociale : Réciprocité, habitat partagé, inclusion.
+Cohésion : Entraide, lien, rencontres.
+Présence : Convivialité, vivre ensemble, écoute.
+Bienveillance : Respect, empathie, partage, confiance
+CRM
+
+Voici les accès au CRM https://cohabilis.zcrmportals.eu/portal/Cohabilis/crm/tab/Contacts/155367000070650062 que nous utilisons actuellement : id jubault.theo@gmail.com / mdp 2026COcohabilis! 
+En parallèle, je suis en train de demander à Cohabilis qu’un accès personnel vous soit créé, afin que vous puissiez ensuite utiliser le CRM avec vos propres identifiants plutôt que les miens.
+Il s’agit pour le moment de la version simple. J’ai également demandé à Cohabilis de pouvoir tester la version avancée, qui offre davantage de fonctionnalités pour le suivi et la gestion des binômes. Je vous ferai signe dès que j’aurai obtenu cet accès afin que vous puissiez également regarder cette version si cela peut être utile pour la suite du projet.
+
+Le Drive partagé
+
+Les accès au Drive si vous souhaitez aller voir les ressources et documents qui y sont disponibles : https://cohabilis.synology.me:5001/#/signin nom d'utilisateur : COAB / mdp : fqkIHUMQ
+Il y a pas mal de documents et de ressources communes : n'hésitez pas à aller y jeter un œil si vous souhaitez mieux comprendre le fonctionnement du dispositif 
+
+Par ailleurs j'avais une question concernant le site. L’association utilise actuellement sa page HelloAsso comme vitrine. Ce n’est pas vraiment problématique pour démarrer, mais plusieurs interlocuteurs institutionnels m’ont fait remarquer qu’une page web permettrait de mieux présenter et surtout de rassurer sur le sérieux et la réalité de l’activité de l’asso. En attendant le site complet, je pense donc qu’il pourrait être intéressant de mettre en ligne une page web simple, propre et peu coûteuse, qui présenterait déjà clairement Coab avant de sortir le site définitif. Comme vous allez travailler sur le développement du futur site, est-ce que vous auriez une idée d'un outil simple à me conseiller pour que je publie ce type de page temporaire ? Je cherche quelque chose de facile à prendre en main, avec un coût très faible voire gratuit, que je puisse mettre en ligne rapidement sans avoir besoin de compétences techniques particulières.
+
+Je pense que cela devrait déjà vous donner pas mal de matière pour le cahier des charges mais je reste disponible si jamais vous avez des questions ou que certains points ne sont pas clairs. J'ai aussi envoyé un message aux binômes chez Coab pour avoir des témoignages afin de les utiliser sur le site internet, vous avez du recevoir un message d'ailleurs. 
+
+Témoignages :
+Ci-dessous 3 témoignages de personnes ayant participé à une cohabitation avec Coab : l’un d’une jeune personne accueillie, d'un jeune homme accueilli HTH et l’autre de Catherine. Ces retours permettent assez bien de comprendre ce que peut être une cohabitation intergénérationnelle solidaire et ce que chaque personne peut en retirer, au-delà de la présentation institutionnelle du dispositif. Ça pourra être une bonne matière pour le futur site, notamment pour illustrer l’activité de Coab et donner une dimension plus humaine. On pourra voir avec les personnes concernées ce que nous souhaitons utiliser et sous quelle forme.
+
+
+Témoignage de Tchaïna (jeune) qui vit chez Jane à Lavelanet
+J’ai  connu coab grâce à la mission locale et ça a été une très belle expérience pour moi j’ai pu faire de très belle rencontre je vis en ce moment avec une personne très accueillante,sociable  qui m’a beaucoup aidé dans mes démarches administratives parce que j’avais beaucoup de difficultés cette personne et l’association Coab m’ont accompagné tout le long des processus pour moi rien à dire de négatives j’ai bien aimé faire cette expérience bien que ça peut paraître un peu effrayant au début mais pour moi j’ai adoré la cohabitation. Je partage avec vous quelques photos de nos sorties à Carcassonne, à la pêche avec son association et de sa chienne Savie qui vit avec nous qui est très mignonne.
+
+Témoignage de Catherine (senior) à Mirepoix
+Je suis très heureuse de faire vivre ce lieu, et de pouvoir ponctuellement rendre service avec lui aussi, c'est un héritage que je me plais à valoriser en ce sens, aussi, j'apprécie de pouvoir avoir de la compagnie, mes 2 cohabitants, dont un fixe, n'ont pas trop de temps pour communiquer ou manger des fois avec moi. Le seul membre important de ma famille ayant été ma sœur née handicapée, est décédé. Les sommes que je reçois lors de ces hébergements me permettent de rajouter du confort à ce lieu, pour tous, moi y compris, ne rajeunissent pas..... l'association découverte il y a peu de temps, COAB, me permet de le faire avec moins de stress, car malheureusement, une personne aidée et malveillante avait mis fin à mes ambitions d'entraide pour ce lieu. Merci à Coab d'exister.
+
+Témoignage de Jérémy (HTH) à Mirepoix
+J'ai connu COAB en juin 2026 aprés avoir été mis à la rue par mon hébergeuse, mis à l'abris par les services sociaux et dans l'attente d'accéder à mon studio à Pamiers. Aprés un entretien, une visite chez Catherine, nous avons accrochés. COAB nous a mis en relation et nous a suivi tout le long de la cohabitation. Je ne connaissais pas le concept de cohabitation intergenerationnelle et j'ai tout de suite adhéré. Cela m'a permis de reprendre du souffle, calmer mon système nerveux et poursuivre ma formation dans de bonnes conditions. 
+
+
+Voici le témoignage de Jane, une senior qui est anglophone et qui habite à Lavelanet
+
+Hi
+Two years ago my husband passed away, Although I have a big family they are of course getting on with their lives .
+My house became very empty so I thought sharing it could be a good idea.
+I contacted Coab who introduced me to Tchaina.
+I have been very lucky to meet this young lady.
+She is very helpful around the house. She has cooked meals from her country for me to taste .
+We have been on several outings together , which we both enjoyed
+I think more than anything someone to sit and talk to about the day, or just the weather , and laugh with, has, been a great experience for me. The winter evenings will not seem as long.
+
