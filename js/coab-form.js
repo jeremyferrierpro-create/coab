@@ -529,7 +529,12 @@
           errorBox.textContent =
             "L'envoi a échoué : " +
             (err && err.message ? err.message : "erreur réseau") +
-            " Réessayez ou appelez le 06 50 77 46 27.";
+            " Réessayez ou appelez le " +
+            ((window.COAB_SITE &&
+              window.COAB_SITE.association &&
+              window.COAB_SITE.association.telephone_display) ||
+              "06 50 77 46 27") +
+            ".";
           errorBox.hidden = false;
           errorBox.scrollIntoView({ behavior: "smooth", block: "center" });
         }

@@ -196,24 +196,77 @@
     msgArea.placeholder = cfg.placeholderMsg;
     msgField.append(msgLabel, msgArea);
 
+    const consentField = document.createElement("div");
+    consentField.className = "coab-dialog__field";
+    const consentLabel = document.createElement("label");
+    consentLabel.setAttribute("for", "coab-consent");
+    consentLabel.textContent =
+      "J'accepte que COAB utilise ces informations pour me recontacter.";
+    const consentInput = document.createElement("input");
+    consentInput.type = "checkbox";
+    consentInput.id = "coab-consent";
+    consentInput.required = true;
+    consentField.append(consentLabel, consentInput);
+
     const submit = document.createElement("button");
     submit.type = "submit";
     submit.className = "coab-dialog__submit";
-    submit.textContent = "Préparer ma demande";
+    submit.textContent = "Envoyer ma demande";
 
     const status = document.createElement("p");
     status.className = "coab-dialog__status";
     status.hidden = true;
     status.setAttribute("role", "status");
 
-    form.append(nameField, contactField, msgField, submit, status);
-    form.addEventListener("submit", (e) => {
+    form.append(nameField, contactField, msgField, consentField, submit, status);
+    form.addEventListener("submit", async (e) => {
       e.preventDefault();
-      status.textContent =
-        "Merci " +
-        nameInput.value.trim() +
-        " ! Pour finaliser votre demande sans attendre, appelez le 06 50 77 46 27 ou écrivez à coab.ariege@gmail.com.";
+      if (!consentInput.checked) {
+        status.textContent =
+          "Merci de cocher la case d'accord pour envoyer votre message.";
+        status.hidden = false;
+        return;
+      }
+      submit.disabled = true;
+      submit.textContent = "Envoi en cours…";
+      try {
+        const tokenRes = await fetch("api/token.php", {
+          credentials: "same-origin",
+          headers: { Accept: "application/json" }
+        });
+        const { token } = await tokenRes.json();
+        const res = await fetch("api/soumettre.php", {
+          method: "POST",
+          credentials: "same-origin",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+            "X-Requested-With": "XMLHttpRequest",
+            "X-CSRF-Token": token || ""
+          },
+          body: JSON.stringify({
+            type: "contact",
+            fields: {
+              nom: nameInput.value.trim(),
+              contact: contactInput.value.trim(),
+              message: msgArea.value.trim(),
+              consentement_rgpd: consentInput.checked ? "on" : ""
+            },
+            submitted_at: new Date().toISOString(),
+            source: roleKey
+          })
+        });
+        const json = await res.json().catch(() => ({}));
+        if (!res.ok || !json.ok) throw new Error(json.error || "erreur");
+        status.textContent =
+          "Merci ! Votre message a bien été envoyé. COAB vous recontacte rapidement.";
+      } catch (_) {
+        status.textContent =
+          "L'envoi a échoué. Appelez le 06 50 77 46 27 ou écrivez à coab.ariege@gmail.com.";
+      }
       status.hidden = false;
+      submit.disabled = false;
+      submit.textContent = "Envoyer ma demande";
     });
 
     dialogBody.appendChild(form);

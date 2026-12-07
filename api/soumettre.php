@@ -9,7 +9,7 @@ session_start();
 header("Content-Type: application/json; charset=utf-8");
 header("Cache-Control: no-store");
 
-const TYPES_VALIDES = ["accueillant", "jeune", "prescripteur"];
+const TYPES_VALIDES = ["accueillant", "jeune", "prescripteur", "contact"];
 const EMAIL_NOTIFICATION = "coab.ariege@gmail.com";
 const CONSERVATION_ANNEES = 2;
 
@@ -171,6 +171,7 @@ function envoyerEmail(string $type, string $reference, string $date, array $cham
         "accueillant" => "Demande d'accueil (personne qui propose un logement)",
         "jeune" => "Candidature jeune (recherche un logement)",
         "prescripteur" => "Orientation par un prescripteur",
+        "contact" => "Message de contact",
     ];
 
     $resume = [];
