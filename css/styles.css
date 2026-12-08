@@ -249,6 +249,27 @@ button {
   text-decoration: underline;
 }
 
+.admin-nav-link {
+  flex: 0 0 auto;
+  font-family: var(--font-condensed);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.0575rem;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  color: var(--color-ink-dark);
+  border: 1px solid var(--color-ink-dark);
+  border-radius: 999px;
+  padding: 0.45rem 0.9rem;
+}
+
+.admin-nav-link:hover {
+  color: var(--color-primary-violet);
+  border-color: var(--color-primary-violet);
+}
+
 /* --------------------------------------------------------------------------
    2. Utilitaires communs
    -------------------------------------------------------------------------- */
